@@ -12,7 +12,7 @@ from xml.sax.saxutils import escape, quoteattr
 
 USER = "svandragt"
 OUT = "releases.atom"
-FEED_URL = f"https://raw.githubusercontent.com/{USER}/{USER}/main/{OUT}"
+FEED_URL = f"https://{USER}.github.io/{USER}/{OUT}"
 MAX_ENTRIES = 50
 
 # Fetch MAX_ENTRIES per repo so one busy repo can't push its own recent
