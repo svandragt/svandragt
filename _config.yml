@@ -1,7 +1,12 @@
 # GitHub Pages config (renders README.md as the site index and serves the releases feed).
+title: Sander van Dragt
+description: Senior Web Engineer building tools for indie publishing and the semantic web, in PHP, Python and Go.
 exclude:
   - CLAUDE.md
   - scripts
 defaults:
   - scope: { path: README.md }
-    values: { layout: profile }
+    values:
+      layout: profile
+      title: Sander van Dragt   # same as site title, so the theme doesn't add an extra heading
+      image: https://github.com/svandragt.png?size=400

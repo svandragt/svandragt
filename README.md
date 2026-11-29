@@ -33,7 +33,7 @@ Senior Web Engineer [@humanmade](https://github.com/humanmade). I build tools fo
 ### 🛠️ What I'm building
 
 ```mermaid
-graph LR
+graph TD
     A[Indie publishing] --> lamb[lamb<br/>microblog]
     A --> cuttlefish[cuttlefish<br/>web framework]
     A --> htmxpress[htmxpress<br/>WordPress + HTMX]
