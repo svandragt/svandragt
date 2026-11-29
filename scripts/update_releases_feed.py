@@ -25,6 +25,7 @@ query($login: String!, $after: String) {
       pageInfo { hasNextPage endCursor }
       nodes {
         name
+        description
         releases(first: %d, orderBy: {field: CREATED_AT, direction: DESC}) {
           nodes { name tagName url publishedAt createdAt updatedAt descriptionHTML isDraft }
         }
@@ -73,6 +74,7 @@ def main():
             if rel["isDraft"]:
                 continue
             rel["date"] = rel["publishedAt"] or rel["createdAt"]
+            rel["repo_desc"] = repo["description"]
             releases.append((repo["name"], rel))
     releases.sort(key=lambda r: r[1]["date"], reverse=True)
     releases = releases[:MAX_ENTRIES]
@@ -104,6 +106,10 @@ def main():
             f"    <id>{escape(rel['url'])}</id>",
             f"    <published>{rel['date']}</published>",
             f"    <updated>{rel['updatedAt'] or rel['date']}</updated>",
+        ]
+        if rel["repo_desc"]:
+            parts.append(f"    <summary>{escape(clean(rel['repo_desc']))}</summary>")
+        parts += [
             f"    <content type=\"html\">{escape(clean(body))}</content>",
             "  </entry>",
         ]
