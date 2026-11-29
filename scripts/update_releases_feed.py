@@ -85,6 +85,7 @@ def main():
     updated = max((r["updatedAt"] or r["date"] for _, r in releases), default=now)
     parts = [
         '<?xml version="1.0" encoding="utf-8"?>',
+        '<?xml-stylesheet type="text/xsl" href="releases.xsl"?>',
         '<feed xmlns="http://www.w3.org/2005/Atom">',
         f"  <title>{USER} — releases</title>",
         f"  <subtitle>Releases across all of {USER}'s GitHub repositories</subtitle>",
