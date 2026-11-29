@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>svandragt — releases</title>
+  <link rel="alternate" type="application/atom+xml" title="svandragt — releases" href="releases.atom">
+  <style>
+    :root { color-scheme: light dark; --fg:#1f2328; --muted:#59636e; --bg:#f6f8fa; --card:#fff; --line:#d1d9e0; --link:#0969da; }
+    @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --muted:#9198a1; --bg:#0d1117; --card:#151b23; --line:#3d444d; --link:#4493f8; } }
+    body { font: 16px/1.55 -apple-system, system-ui, sans-serif; color: var(--fg); background: var(--bg); max-width: 760px; margin: 0 auto; padding: 24px 16px; }
+    a { color: var(--link); }
+    header p { color: var(--muted); margin: 4px 0; }
+    .note { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
+    code.url { word-break: break-all; }
+    details { background: var(--card); border: 1px solid var(--line); border-radius: 8px; margin: 12px 0; padding: 12px 16px; }
+    summary { cursor: pointer; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    summary h2 { font-size: 18px; margin: 0; }
+    .meta, .desc { color: var(--muted); font-size: 14px; margin: 2px 0 0; }
+    .content { font-size: 15px; border-top: 1px solid var(--line); margin-top: 12px; overflow-x: auto; }
+    .content img { max-width: 100%; height: auto; }
+    .content pre { background: var(--bg); padding: 10px; border-radius: 6px; overflow-x: auto; }
+    .content table { border-collapse: collapse; }
+    .content th, .content td { border: 1px solid var(--line); padding: 4px 8px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>svandragt — releases</h1>
+    <p>Releases across all of svandragt's GitHub repositories.</p>
+    <p class="note">Subscribe by adding this address to your feed reader:<br>
+      <a href="releases.atom"><code class="url" id="feed-url">releases.atom</code></a></p>
+  </header>
+  <main id="entries"><p>Loading…</p></main>
+  <script>
+    document.getElementById('feed-url').textContent = new URL('releases.atom', location.href).href;
+    const ns = 'http://www.w3.org/2005/Atom';
+    const text = (el, tag) => (el.getElementsByTagNameNS(ns, tag)[0] || {}).textContent || '';
+    fetch('releases.atom')
+      .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+      .then(xml => {
+        const doc = new DOMParser().parseFromString(xml, 'application/xml');
+        const main = document.getElementById('entries');
+        main.textContent = '';
+        [...doc.getElementsByTagNameNS(ns, 'entry')].forEach((entry, i) => {
+          const d = document.createElement('details');
+          d.open = i === 0;
+          const s = document.createElement('summary');
+          const h = document.createElement('h2');
+          h.textContent = text(entry, 'title');
+          const meta = document.createElement('p');
+          meta.className = 'meta';
+          const a = document.createElement('a');
+          a.href = entry.getElementsByTagNameNS(ns, 'link')[0].getAttribute('href');
+          a.textContent = 'View on GitHub';
+          meta.append(text(entry, 'published').slice(0, 10) + ' · ', a);
+          s.append(h, meta);
+          const desc = text(entry, 'summary');
+          if (desc) { const p = document.createElement('p'); p.className = 'desc'; p.textContent = desc; s.append(p); }
+          const c = document.createElement('div');
+          c.className = 'content';
+          c.innerHTML = text(entry, 'content'); // release notes HTML rendered by GitHub
+          d.append(s, c);
+          main.append(d);
+        });
+      })
+      .catch(e => { document.getElementById('entries').textContent = 'Could not load the feed (' + e.message + ').'; });
+  </script>
+</body>
+</html>
