@@ -1,0 +1,9 @@
+# GitHub Pages config (renders README.md as the site index and serves the releases feed).
+kramdown:
+  parse_block_html: true   # render markdown inside <details> blocks
+exclude:
+  - CLAUDE.md
+  - scripts
+defaults:
+  - scope: { path: README.md }
+    values: { layout: profile }
