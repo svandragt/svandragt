@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-GitHub profile README repo (`svandragt/svandragt`) — the special repo whose `README.md` renders on the GitHub profile page. There is no app or build; the only logic is a script that keeps the "Latest from my blog" section fresh.
+GitHub profile README repo (`svandragt/svandragt`) — the special repo whose `README.md` renders on the GitHub profile page. It also publishes, via GitHub Pages, a combined Atom feed of all releases across `svandragt`'s repos (plus a styled HTML view of it); the Pages index just redirects to vandragt.com. There is no app or build step: a few stdlib-only Python scripts, run daily by a GitHub Actions workflow, keep the README's releases and blog sections and the releases feed fresh.
 
 ## Architecture
 
