@@ -2,9 +2,9 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>svandragt — releases</title>
   <subtitle>Releases across all of svandragt's GitHub repositories</subtitle>
-  <link rel="self" href="https://raw.githubusercontent.com/svandragt/svandragt/main/releases.atom"/>
+  <link rel="self" href="https://svandragt.github.io/svandragt/releases.atom"/>
   <link rel="alternate" href="https://github.com/svandragt"/>
-  <id>https://raw.githubusercontent.com/svandragt/svandragt/main/releases.atom</id>
+  <id>https://svandragt.github.io/svandragt/releases.atom</id>
   <updated>2026-11-21T11:31:17Z</updated>
   <author><name>svandragt</name></author>
   <entry>
