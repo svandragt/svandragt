@@ -8,6 +8,9 @@ GitHub profile README repo (`svandragt/svandragt`) — the special repo whose `R
 
 ## Architecture
 
+`ABOUT.md` is the human-facing overview of this repo — keep it in sync when the architecture below changes.
+
+
 - `README.md` — the profile page content. Two blocks are generated, not hand-edited: `<!-- RELEASES-LIST:START/END -->` and `<!-- BLOG-POST-LIST:START/END -->`.
 - `scripts/update_releases.py` — queries the GitHub GraphQL API (via `gh api graphql`) for the latest release across all public, non-fork repos owned by `svandragt`, takes the 5 most recent, and rewrites the releases block in place.
 - `scripts/update_releases_feed.py` — same GraphQL source, but fetches up to 50 releases per repo (with `descriptionHTML`) and writes the 50 most recent to `releases.atom` — one Atom feed across all repos with full release notes as content and the repo description as summary. Served via GitHub Pages (main branch, root) at https://svandragt.github.io/svandragt/releases.atom and linked from the README.
