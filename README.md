@@ -7,6 +7,8 @@ Senior Web Engineer [@humanmade](https://github.com/humanmade). I build tools fo
 ---
 
 ### 🚀 Latest releases
+[![Releases feed](https://img.shields.io/badge/releases-Atom%20feed-orange?logo=rss&logoColor=white)](https://raw.githubusercontent.com/svandragt/svandragt/main/releases.atom)
+
 <!-- RELEASES-LIST:START -->
 - 2026-11-21 — [park v1.3.0](https://github.com/svandragt/park/releases/tag/v1.3.0)
 - 2026-11-14 — [lamb 0.16.0](https://github.com/svandragt/lamb/releases/tag/0.16.0)

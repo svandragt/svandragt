@@ -17,7 +17,8 @@ jobs:
       - uses: actions/checkout@v7
       - run: python3 scripts/update_blog_posts.py
       - run: python3 scripts/update_releases.py
+      - run: python3 scripts/update_releases_feed.py
       - uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: "chore: update latest blog posts and releases"
-          file_pattern: README.md
+          file_pattern: README.md releases.atom
