@@ -41,8 +41,10 @@ SIGNED_IMG = re.compile(
     r"https://private-user-images\.githubusercontent\.com/\d+/\d+-"
     r"([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\.\w+\?jwt=[^\"'\s<>]*"
 )
+# GitHub-only <g-emoji> wrapper; keep the emoji, drop the tag.
+G_EMOJI = re.compile(r"</?g-emoji[^>]*>")
 # Characters not allowed in XML 1.0.
-INVALID_XML = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f￾￿]")
+INVALID_XML = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\ufffe\uffff]")
 
 
 def clean(s):
@@ -99,6 +101,7 @@ def main():
         body = SIGNED_IMG.sub(
             r"https://github.com/user-attachments/assets/\1", rel["descriptionHTML"] or ""
         )
+        body = G_EMOJI.sub("", body)
         parts += [
             "  <entry>",
             f"    <title>{escape(clean(title))}</title>",
