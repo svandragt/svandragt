@@ -42,8 +42,8 @@ graph TD
     C[Search] --> fafi[fafi<br/>content indexing]
 ```
 
-<details markdown="1">
-<summary markdown="span"><b>📚 Publishing tools</b></summary>
+<details>
+<summary><b>📚 Publishing tools</b></summary>
 
 - [lamb](https://github.com/svandragt/lamb) — Literally Another Micro Blog
 - [cuttlefish](https://github.com/svandragt/cuttlefish) — hackable web framework (WIP)
@@ -51,8 +51,8 @@ graph TD
 
 </details>
 
-<details markdown="1">
-<summary markdown="span"><b>⚙️ Automation &amp; tooling</b></summary>
+<details>
+<summary><b>⚙️ Automation &amp; tooling</b></summary>
 
 - [itool](https://github.com/svandragt/itool) — local internal docker tools runner
 - [toolhub](https://github.com/svandragt/toolhub) — generate a portfolio hub from your repos and gists

@@ -1,13 +1,8 @@
-# GitHub Pages config (renders README.md as the site index and serves the releases feed).
-title: Sander van Dragt
-tagline: Senior Web Engineer   # used in the browser tab title
-description: Senior Web Engineer building tools for indie publishing and the semantic web, in PHP, Python and Go.
+# GitHub Pages config. The site index (README.md) redirects to vandragt.com;
+# Pages is kept for the releases feed (releases.atom / .html / .xsl).
 exclude:
   - CLAUDE.md
   - scripts
 defaults:
   - scope: { path: README.md }
-    values:
-      layout: profile
-      title: Sander van Dragt   # same as site title, so the theme doesn't add an extra heading
-      image: https://github.com/svandragt.png?size=400
+    values: { layout: redirect }
