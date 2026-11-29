@@ -13,6 +13,7 @@
     <id>https://github.com/svandragt/park/releases/tag/v1.3.0</id>
     <published>2026-11-21T11:31:17Z</published>
     <updated>2026-11-21T11:31:17Z</updated>
+    <summary>CLI tool backed by SQLite for saving and recalling work context across repos and machines</summary>
     <content type="html">&lt;p&gt;park v1.3.0 shows your coding agent the parked items that matter for the file it is working on, and reports whether parked items get used.&lt;/p&gt;
 &lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
@@ -84,6 +85,7 @@ park hook --install&lt;/pre&gt;&lt;/div&gt;
     <id>https://github.com/svandragt/lamb/releases/tag/0.16.0</id>
     <published>2026-11-14T13:54:33Z</published>
     <updated>2026-11-14T13:54:46Z</updated>
+    <summary>Self-hosted PHP microblogging platform with SQLite storage, Micropub, and full-text search</summary>
     <content type="html">&lt;p&gt;Lamb 0.16.0 replaces the settings text box with a form and makes Lamb more opinionated: five settings are deprecated and stop working in 0.17. A post with broken front matter is now refused instead of saved with its fields dropped.&lt;/p&gt;
 &lt;h2&gt;&lt;g-emoji class="g-emoji" alias="warning"&gt;⚠️&lt;/g-emoji&gt; Before you upgrade&lt;/h2&gt;
 &lt;ul&gt;
@@ -180,6 +182,7 @@ park hook --install&lt;/pre&gt;&lt;/div&gt;
     <id>https://github.com/svandragt/lamb/releases/tag/0.15.1</id>
     <published>2026-11-04T14:37:25Z</published>
     <updated>2026-11-04T14:37:39Z</updated>
+    <summary>Self-hosted PHP microblogging platform with SQLite storage, Micropub, and full-text search</summary>
     <content type="html">&lt;p&gt;Lamb 0.15.1 fixes a webmention encoding bug that 0.15.0 introduced, and two smaller problems found in review. Upgrade if your site receives webmentions.&lt;/p&gt;
 &lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
@@ -236,6 +239,7 @@ park hook --install&lt;/pre&gt;&lt;/div&gt;
     <id>https://github.com/svandragt/lamb/releases/tag/0.15.0</id>
     <published>2026-11-04T12:53:59Z</published>
     <updated>2026-11-04T13:43:58Z</updated>
+    <summary>Self-hosted PHP microblogging platform with SQLite storage, Micropub, and full-text search</summary>
     <content type="html">&lt;p&gt;Lamb 0.15.0 makes upgrades explicit and safer. Page views no longer write to the database, and imported videos now play. It also removes several old entry points, so read the breaking changes before you upgrade from 0.14.0.&lt;/p&gt;
 &lt;h2&gt;&lt;g-emoji class="g-emoji" alias="warning"&gt;⚠️&lt;/g-emoji&gt; Breaking changes&lt;/h2&gt;
 &lt;ul&gt;
@@ -338,6 +342,7 @@ park hook --install&lt;/pre&gt;&lt;/div&gt;
     <id>https://github.com/svandragt/streamcables/releases/tag/v0.3.0</id>
     <published>2026-11-01T12:59:40Z</published>
     <updated>2026-11-01T12:59:40Z</updated>
+    <summary>Python tool that reads Icecast now-playing metadata and posts it to social media</summary>
     <content type="html">&lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Install StreamCables from PyPI again, with &lt;code&gt;pip install streamcables&lt;/code&gt;.&lt;/li&gt;
@@ -407,6 +412,7 @@ park hook --install&lt;/pre&gt;&lt;/div&gt;
     <id>https://github.com/svandragt/fafi/releases/tag/0.3.1</id>
     <published>2026-11-01T12:30:49Z</published>
     <updated>2026-11-01T12:31:14Z</updated>
+    <summary>Go CLI and web UI that indexes browser bookmarks and full-text searches their content</summary>
     <content type="html">&lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Download a ready-built &lt;code&gt;fafi2&lt;/code&gt; for Linux (amd64, arm64) or macOS (arm64) from this page.&lt;/li&gt;
@@ -454,6 +460,7 @@ systemctl --user restart fafi.service&lt;/pre&gt;&lt;/div&gt;
     <id>https://github.com/svandragt/diffsplainer/releases/tag/v0.1.0</id>
     <published>2026-11-01T12:20:00Z</published>
     <updated>2026-11-01T12:20:44Z</updated>
+    <summary>Experiment to review GitHub pull requests with a Claude Code explanation next to each diff chunk</summary>
     <content type="html">&lt;p&gt;The first public release of Diffsplainer, a local web app that explains a GitHub pull request chunk by chunk, using Claude Code.&lt;/p&gt;
 &lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
@@ -515,6 +522,7 @@ systemctl --user restart fafi.service&lt;/pre&gt;&lt;/div&gt;
     <id>https://github.com/svandragt/park/releases/tag/v1.2.0</id>
     <published>2026-10-30T16:01:36Z</published>
     <updated>2026-10-30T16:36:42Z</updated>
+    <summary>CLI tool backed by SQLite for saving and recalling work context across repos and machines</summary>
     <content type="html">&lt;p&gt;park v1.2.0 groups items under milestones, files items under another repo, and fixes three things that misled the author.&lt;/p&gt;
 &lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
@@ -585,6 +593,7 @@ park version&lt;/pre&gt;&lt;/div&gt;
     <id>https://github.com/svandragt/tinylistings/releases/tag/v1.0.0</id>
     <published>2026-10-28T22:55:00Z</published>
     <updated>2026-10-28T22:55:00Z</updated>
+    <summary>Small, fast listing pages for people selling on eBay: SEO landing pages rebuilt every six hours, buying stays on eBay</summary>
     <content type="html">&lt;p&gt;The first release of tinylistings. It turns the listings of one or more eBay seller accounts into a small, fast website that search engines can crawl, while buying and payment stay on eBay.&lt;/p&gt;
 &lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
@@ -656,6 +665,7 @@ park version&lt;/pre&gt;&lt;/div&gt;
     <id>https://github.com/svandragt/herdr-dash/releases/tag/v0.3.0</id>
     <published>2026-10-28T13:21:16Z</published>
     <updated>2026-10-28T13:21:16Z</updated>
+    <summary>Kanban board for herdr-managed agent sessions</summary>
     <content type="html">&lt;p&gt;You can now hide a session from the board by the name of the folder it runs in.&lt;/p&gt;
 &lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
@@ -693,6 +703,7 @@ park version&lt;/pre&gt;&lt;/div&gt;
     <id>https://github.com/svandragt/vivace/releases/tag/v0.23.0</id>
     <published>2026-10-28T00:41:48Z</published>
     <updated>2026-10-28T11:35:57Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;code&gt;viv run&lt;/code&gt;, &lt;code&gt;viv x&lt;/code&gt; and the platform checks now use the &lt;code&gt;php&lt;/code&gt; on &lt;code&gt;PATH&lt;/code&gt;, as Composer does, unless the project names its own PHP in &lt;code&gt;extra.viv.php&lt;/code&gt;.&lt;/li&gt;
@@ -806,6 +817,7 @@ park version&lt;/pre&gt;&lt;/div&gt;
     <id>https://github.com/svandragt/lamb/releases/tag/0.15.0-rc2</id>
     <published>2026-10-27T23:30:57Z</published>
     <updated>2026-10-27T23:31:13Z</updated>
+    <summary>Self-hosted PHP microblogging platform with SQLite storage, Micropub, and full-text search</summary>
     <content type="html">&lt;p&gt;Second release candidate for 0.15.0. Since rc1, upgrades run their one-time data migrations as an explicit step, page views no longer write to the database, imported videos now play, and the Docker Compose install works again.&lt;/p&gt;
 &lt;h2&gt;&lt;g-emoji class="g-emoji" alias="warning"&gt;⚠️&lt;/g-emoji&gt; Breaking changes&lt;/h2&gt;
 &lt;p&gt;These are new since rc1:&lt;/p&gt;
@@ -890,6 +902,7 @@ park version&lt;/pre&gt;&lt;/div&gt;
     <id>https://github.com/svandragt/vivace/releases/tag/v0.22.0</id>
     <published>2026-10-27T12:39:23Z</published>
     <updated>2026-10-27T12:44:43Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;code&gt;composer &amp;lt;script&amp;gt;&lt;/code&gt; through the shim now runs the project's own script, as Composer does.&lt;/li&gt;
@@ -989,6 +1002,7 @@ park version&lt;/pre&gt;&lt;/div&gt;
     <id>https://github.com/svandragt/herdr-dash/releases/tag/v0.2.0</id>
     <published>2026-10-26T11:47:26Z</published>
     <updated>2026-10-26T11:47:26Z</updated>
+    <summary>Kanban board for herdr-managed agent sessions</summary>
     <content type="html">&lt;p&gt;You can now open the board from your phone over a private network.&lt;/p&gt;
 &lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
@@ -1041,6 +1055,7 @@ park version&lt;/pre&gt;&lt;/div&gt;
     <id>https://github.com/svandragt/herdr-dash/releases/tag/v0.1.0</id>
     <published>2026-10-20T15:09:27Z</published>
     <updated>2026-10-20T15:09:27Z</updated>
+    <summary>Kanban board for herdr-managed agent sessions</summary>
     <content type="html">&lt;p&gt;First tagged release of herdr-dash, a kanban board for your herdr agents.&lt;/p&gt;
 &lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
@@ -1092,6 +1107,7 @@ park version&lt;/pre&gt;&lt;/div&gt;
     <id>https://github.com/svandragt/vivace/releases/tag/v0.21.0</id>
     <published>2026-10-06T20:48:00Z</published>
     <updated>2026-10-07T13:32:08Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;code&gt;viv isolate&lt;/code&gt; prefixes a WordPress plugin's bundled libraries, so a plugin that ships its own Guzzle or AWS SDK stops clashing with the site's copy.&lt;/li&gt;
@@ -1217,6 +1233,7 @@ park version&lt;/pre&gt;&lt;/div&gt;
     <id>https://github.com/svandragt/vivace/releases/tag/v0.20.0</id>
     <published>2026-09-29T19:22:21Z</published>
     <updated>2026-09-29T19:24:32Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;A project can commit &lt;code&gt;viv.lock&lt;/code&gt; alone: &lt;code&gt;viv install&lt;/code&gt; generates &lt;code&gt;composer.lock&lt;/code&gt; from it, and &lt;code&gt;viv lock export --check&lt;/code&gt; proves the two agree.&lt;/li&gt;
@@ -1305,6 +1322,7 @@ make install               &lt;span class="pl-c"&gt;&lt;span class="pl-c"&gt;#&l
     <id>https://github.com/svandragt/vivace/releases/tag/v0.19.0</id>
     <published>2026-09-29T08:56:37Z</published>
     <updated>2026-09-29T08:57:26Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;code&gt;viv php install&lt;/code&gt; downloads a self-contained PHP build and pins it in &lt;code&gt;composer.json&lt;/code&gt;; no root, no system package manager.&lt;/li&gt;
@@ -1405,6 +1423,7 @@ make install               &lt;span class="pl-c"&gt;&lt;span class="pl-c"&gt;#&l
     <id>https://github.com/svandragt/vivace/releases/tag/v0.18.0</id>
     <published>2026-09-27T12:08:58Z</published>
     <updated>2026-09-27T12:34:07Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Install projects with old locks the way Composer does: four differences found in locks from 2015 to 2025 are fixed.&lt;/li&gt;
@@ -1496,6 +1515,7 @@ make install-shim   &lt;span class="pl-c"&gt;&lt;span class="pl-c"&gt;#&lt;/span
     <id>https://github.com/svandragt/vivace/releases/tag/v0.17.0</id>
     <published>2026-09-26T10:49:41Z</published>
     <updated>2026-09-26T10:51:34Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;code&gt;viv workspace init &amp;lt;pattern&amp;gt;...&lt;/code&gt; writes one top-level &lt;code&gt;composer.json&lt;/code&gt; that requires every package in the repository and installs it; &lt;code&gt;viv workspace add &amp;lt;path&amp;gt;&lt;/code&gt; grows it by one member.&lt;/li&gt;
@@ -1582,6 +1602,7 @@ make install-shim   &lt;span class="pl-c"&gt;&lt;span class="pl-c"&gt;#&lt;/span
     <id>https://github.com/svandragt/vivace/releases/tag/v0.16.0</id>
     <published>2026-09-24T18:36:42Z</published>
     <updated>2026-09-24T18:39:03Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;code&gt;viv install&lt;/code&gt; now refuses, before writing anything, when the lock needs a PHP version, extension or library your PHP does not have, with Composer's exact wording.&lt;/li&gt;
@@ -1673,6 +1694,7 @@ make install-shim   &lt;span class="pl-c"&gt;&lt;span class="pl-c"&gt;#&lt;/span
     <id>https://github.com/svandragt/vivace/releases/tag/v0.15.0</id>
     <published>2026-09-23T13:20:04Z</published>
     <updated>2026-09-23T13:22:02Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Merging two branches that both changed &lt;code&gt;composer.lock&lt;/code&gt; no longer needs a human: register viv as the git merge driver and the lock merges by package, re-solving only what the two sides disagree on.&lt;/li&gt;
@@ -1765,6 +1787,7 @@ make install-shim                 &lt;span class="pl-c"&gt;&lt;span class="pl-c"
     <id>https://github.com/svandragt/gala-xy/releases/tag/v0.3.0</id>
     <published>2026-09-21T09:20:04Z</published>
     <updated>2026-09-21T09:20:04Z</updated>
+    <summary>Gala window manager plugin adding a focus border and Alt-Tab-style switching</summary>
     <content type="html">&lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;An on-screen panel now lists the windows while you switch, so you can see how many more presses reach the one you want.&lt;/li&gt;
@@ -1834,6 +1857,7 @@ make install
     <id>https://github.com/svandragt/vivace/releases/tag/v0.14.0</id>
     <published>2026-09-18T13:41:53Z</published>
     <updated>2026-09-18T13:57:21Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;p&gt;viv installs PHP dependencies from a &lt;code&gt;composer.lock&lt;/code&gt; and writes the same &lt;code&gt;vendor/&lt;/code&gt; Composer would, byte for byte. This is the last release whose only job is that. From here, viv is a research vehicle for package-manager design: each chapter in &lt;a href="https://github.com/svandragt/vivace/blob/main/docs/research.md"&gt;&lt;code&gt;docs/research.md&lt;/code&gt;&lt;/a&gt; asks one question, ships behind a flag, and is measured against this compat mode as the control. Compat fixes continue when a real project hits one.&lt;/p&gt;
 &lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
@@ -1965,6 +1989,7 @@ make install
     <id>https://github.com/svandragt/jotta-tools/releases/tag/0.3</id>
     <published>2026-09-16T07:42:15Z</published>
     <updated>2026-09-16T15:29:27Z</updated>
+    <summary>Bash tools that alert when Jottacloud sync stalls and diagnose sync and backup issues</summary>
     <content type="html">&lt;p&gt;The canary stops paging you for stalls that jottad clears on its own.&lt;/p&gt;
 &lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
@@ -2029,6 +2054,7 @@ make install&lt;/pre&gt;&lt;/div&gt;
     <id>https://github.com/svandragt/vivace/releases/tag/v0.13.0</id>
     <published>2026-09-15T08:18:48Z</published>
     <updated>2026-09-15T08:20:12Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;p&gt;viv installs PHP dependencies from a &lt;code&gt;composer.lock&lt;/code&gt; and writes the same &lt;code&gt;vendor/&lt;/code&gt; Composer would, byte for byte. This release is about trust: no viv command reports success for work it did not do, viv's licence now matches the code it ships, and the speed table was measured again rather than carried forward.&lt;/p&gt;
 &lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
@@ -2138,6 +2164,7 @@ make install&lt;/pre&gt;&lt;/div&gt;
     <id>https://github.com/svandragt/vivace/releases/tag/v0.12.0</id>
     <published>2026-09-14T18:58:24Z</published>
     <updated>2026-09-14T18:59:10Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;p&gt;viv installs PHP dependencies from a &lt;code&gt;composer.lock&lt;/code&gt; and writes the same &lt;code&gt;vendor/&lt;/code&gt; Composer would, byte for byte. This release is about getting a real project onto viv without editing it: a container image for your Dockerfile's vendor stage, a shim that understands the flags your scripts already pass, and two fixes for cases where a "migrated" build was quietly still running Composer.&lt;/p&gt;
 &lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
@@ -2239,6 +2266,7 @@ COPY --from=vendor /app/vendor /app/vendor"&gt;&lt;pre&gt;&lt;span class="pl-k"&
     <id>https://github.com/svandragt/park/releases/tag/v1.1.0</id>
     <published>2026-09-14T08:46:30Z</published>
     <updated>2026-09-14T08:46:30Z</updated>
+    <summary>CLI tool backed by SQLite for saving and recalling work context across repos and machines</summary>
     <content type="html">&lt;p&gt;park now works on more than one machine without corrupting its database.&lt;/p&gt;
 &lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
@@ -2326,6 +2354,7 @@ export PARK_SYNC_DIR=&amp;quot;$HOME/sync/park&amp;quot;"&gt;&lt;pre&gt;&lt;span
     <id>https://github.com/svandragt/vivace/releases/tag/v0.11.0</id>
     <published>2026-09-14T07:59:18Z</published>
     <updated>2026-09-14T08:17:49Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;p&gt;viv installs PHP dependencies from a &lt;code&gt;composer.lock&lt;/code&gt; and writes the same &lt;code&gt;vendor/&lt;/code&gt; Composer would, byte for byte. This is the first release that GitHub does not mark as a pre-release, which is a smaller change than it sounds and a bigger one than it reads: &lt;code&gt;releases/latest&lt;/code&gt; now answers, so a CI step or a Dockerfile can install viv without pinning a version by hand.&lt;/p&gt;
 &lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
@@ -2432,6 +2461,7 @@ make install-shim   &lt;span class="pl-c"&gt;&lt;span class="pl-c"&gt;#&lt;/span
     <id>https://github.com/svandragt/vivace/releases/tag/v0.10.0</id>
     <published>2026-09-13T10:09:12Z</published>
     <updated>2026-09-13T10:10:04Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;p&gt;viv installs PHP dependencies from a &lt;code&gt;composer.lock&lt;/code&gt; and writes the same &lt;code&gt;vendor/&lt;/code&gt; Composer would, byte for byte. This release makes cold installs faster, gives &lt;code&gt;update&lt;/code&gt; a way to skip work it already did, and adds a check that viv's resolver agrees with Composer's across the whole test corpus rather than on fixtures alone.&lt;/p&gt;
 &lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
@@ -2514,6 +2544,7 @@ make install-shim   &lt;span class="pl-c"&gt;&lt;span class="pl-c"&gt;#&lt;/span
     <id>https://github.com/svandragt/vivace/releases/tag/v0.9.0</id>
     <published>2026-09-10T10:23:03Z</published>
     <updated>2026-09-10T10:23:22Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;code&gt;viv update&lt;/code&gt; is now faster than Composer's on every project in the corpus; on a 101-package Laravel lock it went from 607 ms to 230 ms against Composer's 311 ms.&lt;/li&gt;
@@ -2620,6 +2651,7 @@ make install &lt;span class="pl-k"&gt;&amp;amp;&amp;amp;&lt;/span&gt; make insta
     <id>https://github.com/svandragt/vivace/releases/tag/v0.8.0</id>
     <published>2026-09-09T17:25:26Z</published>
     <updated>2026-09-09T17:25:51Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;code&gt;viv update&lt;/code&gt; now refuses versions with a known security advisory, the way Composer does, so the two write the same lock.&lt;/li&gt;
@@ -2726,6 +2758,7 @@ make install &lt;span class="pl-k"&gt;&amp;amp;&amp;amp;&lt;/span&gt; make insta
     <id>https://github.com/svandragt/lamb/releases/tag/0.15.0-rc1</id>
     <published>2026-09-09T09:42:34Z</published>
     <updated>2026-09-09T09:42:48Z</updated>
+    <summary>Self-hosted PHP microblogging platform with SQLite storage, Micropub, and full-text search</summary>
     <content type="html">&lt;p&gt;First release candidate for 0.15.0. The theme is authoring and media: drafts survive a reload, phones can attach photos directly, and uploads render responsively.&lt;/p&gt;
 &lt;h2&gt;&lt;g-emoji class="g-emoji" alias="warning"&gt;⚠️&lt;/g-emoji&gt; Breaking changes&lt;/h2&gt;
 &lt;ul&gt;
@@ -2776,6 +2809,7 @@ make install &lt;span class="pl-k"&gt;&amp;amp;&amp;amp;&lt;/span&gt; make insta
     <id>https://github.com/svandragt/vivace/releases/tag/v0.7.0</id>
     <published>2026-09-08T13:26:49Z</published>
     <updated>2026-09-08T13:39:52Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;code&gt;viv install&lt;/code&gt; now works on a project that Composer installed. No flag needed.&lt;/li&gt;
@@ -2848,6 +2882,7 @@ make install-shim    # the composer drop-in
     <id>https://github.com/svandragt/vivace/releases/tag/v0.6.0</id>
     <published>2026-09-07T21:21:17Z</published>
     <updated>2026-09-07T21:22:24Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;h2&gt;[0.6.0] - 2026-09-07&lt;/h2&gt;
 &lt;h3&gt;Added&lt;/h3&gt;
 &lt;ul&gt;
@@ -2894,6 +2929,7 @@ make install-shim    # the composer drop-in
     <id>https://github.com/svandragt/repoman/releases/tag/0.4</id>
     <published>2026-09-07T09:47:25Z</published>
     <updated>2026-09-07T09:55:06Z</updated>
+    <summary>Bash script that exports and re-clones a list of local git repositories</summary>
     <content type="html">&lt;h2&gt;New&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;code&gt;-d&lt;/code&gt;, &lt;code&gt;--dirty&lt;/code&gt;: list only repositories with uncommitted changes. Combine with &lt;code&gt;-a&lt;/code&gt; to find every repo that needs a commit. Closes &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="1114874777" data-permission-text="Title is private" data-url="https://github.com/svandragt/repoman/issues/4" data-hovercard-type="issue" data-hovercard-url="/svandragt/repoman/issues/4/hovercard" href="https://github.com/svandragt/repoman/issues/4"&gt;#4&lt;/a&gt;.&lt;/li&gt;
@@ -2916,6 +2952,7 @@ make install-shim    # the composer drop-in
     <id>https://github.com/svandragt/vivace/releases/tag/v0.5.0</id>
     <published>2026-09-07T03:52:47Z</published>
     <updated>2026-09-07T03:56:34Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;p&gt;Proof of concept, not production ready.&lt;/p&gt;
 &lt;p&gt;Reach release. New commands, all byte-matched to Composer's plain output on the fixtures: show, tree, outdated, why, audit, validate, update-lock, run, exec. Private Composer repositories: Satis and Private Packagist (v1 and v2 protocols), multiple repositories with canonical ordering. Beyond Composer: viv x runs a Packagist tool without installing it into the project, the way uvx does.&lt;/p&gt;
 &lt;p&gt;Solver: PoolOptimizer ported and constraints compiled once; viv update on the 101-package Laravel lock goes from 8.7 s to 4.9 s with locks byte-identical (Composer: 1.2 s; the remaining hotspots are &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="5369686942" data-permission-text="Title is private" data-url="https://github.com/svandragt/vivace/issues/89" data-hovercard-type="issue" data-hovercard-url="/svandragt/vivace/issues/89/hovercard" href="https://github.com/svandragt/vivace/issues/89"&gt;#89&lt;/a&gt; and &lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="5369687075" data-permission-text="Title is private" data-url="https://github.com/svandragt/vivace/issues/90" data-hovercard-type="issue" data-hovercard-url="/svandragt/vivace/issues/90/hovercard" href="https://github.com/svandragt/vivace/issues/90"&gt;#90&lt;/a&gt;). Install warm 42 ms, no-op 7 ms, install -o warm 61 ms.&lt;/p&gt;
@@ -2941,6 +2978,7 @@ make install-shim    # the composer drop-in
     <id>https://github.com/svandragt/vivace/releases/tag/v0.4.0</id>
     <published>2026-09-06T23:54:28Z</published>
     <updated>2026-09-06T23:58:10Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;p&gt;Proof of concept, not production ready.&lt;/p&gt;
 &lt;p&gt;Hardening release. Warm install on the 101-package Laravel lock drops from 140 ms to 42 ms (parallel linking), install -o from 370 ms to 124 ms (classmap cache). New: --offline, preferred-install: source, tar.bz2, extraction size caps, streaming downloads, viv cache size and gc, Bitbucket OAuth, native adapters for the phpcs installer, phpstan extension-installer, spi and composer-patches, fuzz targets and coverage in CI, a profile of where the time goes (bench/results/profile.md), and a README statement of which Composer commands viv covers.&lt;/p&gt;
 &lt;p&gt;Sweep: 8 of 10 pinned popular projects byte-identical to Composer in dev and no-dev, 2 skipped for unsupported plugins. Report: compat/results/v0.4.0.md.&lt;/p&gt;
@@ -2983,6 +3021,7 @@ make install-shim    # the composer drop-in
     <id>https://github.com/svandragt/vivace/releases/tag/v0.3.0</id>
     <published>2026-09-06T20:24:42Z</published>
     <updated>2026-09-06T20:24:42Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;p&gt;Proof of concept, not production ready.&lt;/p&gt;
 &lt;p&gt;viv now resolves: &lt;code&gt;viv update&lt;/code&gt;, &lt;code&gt;viv require&lt;/code&gt; and &lt;code&gt;viv remove&lt;/code&gt; write a composer.lock that Composer accepts unchanged, using a port of Composer's own solver. Also lifecycle scripts, path and git repositories, composer/installers paths, &lt;code&gt;viv normalize&lt;/code&gt; on by default, a &lt;code&gt;composer&lt;/code&gt; shim, &lt;code&gt;viv cache prune&lt;/code&gt;, and a release compatibility sweep.&lt;/p&gt;
 &lt;p&gt;Sweep: 8 of 10 pinned popular projects byte-identical to Composer in dev and no-dev; 2 skipped for unsupported plugins. Report: compat/results/v0.3.0.md.&lt;/p&gt;
@@ -3024,6 +3063,7 @@ make install-shim    # the composer drop-in
     <id>https://github.com/svandragt/vivace/releases/tag/v0.2.0</id>
     <published>2026-09-06T20:15:11Z</published>
     <updated>2026-09-06T20:15:26Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;p&gt;Proof of concept, not production ready.&lt;/p&gt;
 &lt;p&gt;Closed in milestone 0.2 compatibility and speed:&lt;/p&gt;
 &lt;ul&gt;
@@ -3046,6 +3086,7 @@ make install-shim    # the composer drop-in
     <id>https://github.com/svandragt/vivace/releases/tag/v0.1.0</id>
     <published>2026-09-06T20:15:09Z</published>
     <updated>2026-09-06T20:15:09Z</updated>
+    <summary>Rust reimplementation of Composer that installs from composer.lock faster than PHP Composer</summary>
     <content type="html">&lt;p&gt;Proof of concept, not production ready. Installs from an existing composer.lock and writes a vendor/ byte-identical to Composer 2.10.2.&lt;/p&gt;
 &lt;p&gt;See JOURNAL.md for the story and bench/results/ for numbers.&lt;/p&gt;
 &lt;p&gt;Highlights: content-addressed store with hardlinks, PSR-0/4, classmap and files autoloading, platform_check.php, installed.json and installed.php, auth.json credentials.&lt;/p&gt;
@@ -3057,6 +3098,7 @@ make install-shim    # the composer drop-in
     <id>https://github.com/svandragt/park/releases/tag/1.0</id>
     <published>2026-08-28T15:06:45Z</published>
     <updated>2026-08-28T15:06:45Z</updated>
+    <summary>CLI tool backed by SQLite for saving and recalling work context across repos and machines</summary>
     <content type="html">&lt;p&gt;First stable release.&lt;/p&gt;
 &lt;h2&gt;What's new since 0.2&lt;/h2&gt;
 &lt;ul&gt;
@@ -3073,6 +3115,7 @@ make install-shim    # the composer drop-in
     <id>https://github.com/svandragt/hello-browser/releases/tag/0.3.0</id>
     <published>2026-08-27T10:17:41Z</published>
     <updated>2026-08-27T10:18:51Z</updated>
+    <summary>GTK4 WebKitGTK webview wrapper that turns a local web app into a desktop app</summary>
     <content type="html">&lt;h2&gt;Features&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Per-window identity: &lt;code&gt;--class&lt;/code&gt; / &lt;code&gt;--app-id&lt;/code&gt; sets the X11 WM_CLASS and Wayland app_id, so launchers can group windows under their own dock icon.&lt;/li&gt;
@@ -3094,6 +3137,7 @@ make install-shim    # the composer drop-in
     <id>https://github.com/svandragt/lamb/releases/tag/0.14.0</id>
     <published>2026-08-24T22:39:33Z</published>
     <updated>2026-08-25T08:56:13Z</updated>
+    <summary>Self-hosted PHP microblogging platform with SQLite storage, Micropub, and full-text search</summary>
     <content type="html">&lt;p&gt;Lamb 0.14.0 — Convergence&lt;/p&gt;
 &lt;p&gt;This release is mostly internal: a sweep that converged ten duplicated mechanisms behind the recurring bugs (visibility rules, the post-write path, feed generation, config resolution, XML escaping), so the same fix no longer has to be made in several places. A handful of those changes are visible when you run a blog.&lt;/p&gt;
 &lt;h2&gt;Fixed&lt;/h2&gt;
@@ -3118,6 +3162,7 @@ make install-shim    # the composer drop-in
     <id>https://github.com/svandragt/lamb/releases/tag/0.13.0</id>
     <published>2026-08-22T11:58:33Z</published>
     <updated>2026-08-22T11:58:50Z</updated>
+    <summary>Self-hosted PHP microblogging platform with SQLite storage, Micropub, and full-text search</summary>
     <content type="html">&lt;p&gt;Lamb 0.13.0 is a large maintenance and hardening release: importers and a full&lt;br&gt;
 site export, tighter Micropub handling, faster feeds and listings on big sites,&lt;br&gt;
 and a broad security and bug-fix sweep. The minimum PHP version is now 8.4.&lt;/p&gt;
@@ -3197,6 +3242,7 @@ and in reply links.&lt;/li&gt;
     <id>https://github.com/svandragt/lamb/releases/tag/0.13.0-rc2</id>
     <published>2026-08-21T23:03:48Z</published>
     <updated>2026-08-21T23:17:08Z</updated>
+    <summary>Self-hosted PHP microblogging platform with SQLite storage, Micropub, and full-text search</summary>
     <content type="html">&lt;p&gt;This pre-release builds on 0.13.0-rc1 with a large round of correctness and hardening fixes across posting, feeds, import/export, and the admin. All changes below are new since rc1.&lt;/p&gt;
 &lt;h2&gt;Upgrade notes&lt;/h2&gt;
 &lt;ul&gt;
@@ -3265,6 +3311,7 @@ and in reply links.&lt;/li&gt;
     <id>https://github.com/svandragt/gala-xy/releases/tag/v0.2.0</id>
     <published>2026-08-21T09:11:31Z</published>
     <updated>2026-08-21T09:34:29Z</updated>
+    <summary>Gala window manager plugin adding a focus border and Alt-Tab-style switching</summary>
     <content type="html">&lt;h2&gt;Window switching&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Super+Left and Super+Right switch focus between the open windows on the current workspace, in most-recently-used order and wrapping at the ends — like Alt+Tab, on discrete key presses. Excluded windows (panels, docks) are skipped.&lt;/li&gt;
@@ -3286,6 +3333,7 @@ and in reply links.&lt;/li&gt;
     <id>https://github.com/svandragt/jotta-tools/releases/tag/0.2</id>
     <published>2026-08-18T11:30:01Z</published>
     <updated>2026-08-18T11:30:01Z</updated>
+    <summary>Bash tools that alert when Jottacloud sync stalls and diagnose sync and backup issues</summary>
     <content type="html">&lt;p&gt;&lt;code&gt;sync-buddy&lt;/code&gt; is now &lt;code&gt;jotta-buddy&lt;/code&gt;, and reports on backup as well as sync.&lt;/p&gt;
 &lt;h2&gt;Breaking&lt;/h2&gt;
 &lt;p&gt;The script is renamed, so the old symlink is left dangling. After &lt;code&gt;make install&lt;/code&gt;, remove it:&lt;/p&gt;
@@ -3332,6 +3380,7 @@ and in reply links.&lt;/li&gt;
     <id>https://github.com/svandragt/jotta-tools/releases/tag/0.1</id>
     <published>2026-08-17T12:26:32Z</published>
     <updated>2026-08-17T12:26:32Z</updated>
+    <summary>Bash tools that alert when Jottacloud sync stalls and diagnose sync and backup issues</summary>
     <content type="html">&lt;p&gt;initial release&lt;/p&gt;</content>
   </entry>
   <entry>
@@ -3340,6 +3389,7 @@ and in reply links.&lt;/li&gt;
     <id>https://github.com/svandragt/lamb/releases/tag/0.13.0-rc1</id>
     <published>2026-08-16T14:30:10Z</published>
     <updated>2026-08-21T13:31:12Z</updated>
+    <summary>Self-hosted PHP microblogging platform with SQLite storage, Micropub, and full-text search</summary>
     <content type="html">&lt;p&gt;A release candidate for 0.13.0. Try it on a test install before you put it on&lt;br&gt;
 a site you care about, and report anything that looks wrong.&lt;/p&gt;
 &lt;p&gt;The headline is that you can now get your content out of Lamb and back into it:&lt;br&gt;
