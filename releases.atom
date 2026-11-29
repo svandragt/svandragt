@@ -87,7 +87,7 @@ park hook --install&lt;/pre&gt;&lt;/div&gt;
     <updated>2026-11-14T13:54:46Z</updated>
     <summary>Self-hosted PHP microblogging platform with SQLite storage, Micropub, and full-text search</summary>
     <content type="html">&lt;p&gt;Lamb 0.16.0 replaces the settings text box with a form and makes Lamb more opinionated: five settings are deprecated and stop working in 0.17. A post with broken front matter is now refused instead of saved with its fields dropped.&lt;/p&gt;
-&lt;h2&gt;&lt;g-emoji class="g-emoji" alias="warning"&gt;⚠️&lt;/g-emoji&gt; Before you upgrade&lt;/h2&gt;
+&lt;h2&gt;⚠️ Before you upgrade&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;The first save of the new settings form drops any comments in your stored settings. Copy them somewhere first if you want to keep them.&lt;/li&gt;
 &lt;li&gt;The settings form requires a site title, a site URL and an author name. Fill them in the first time you save.&lt;/li&gt;
@@ -241,7 +241,7 @@ park hook --install&lt;/pre&gt;&lt;/div&gt;
     <updated>2026-11-04T13:43:58Z</updated>
     <summary>Self-hosted PHP microblogging platform with SQLite storage, Micropub, and full-text search</summary>
     <content type="html">&lt;p&gt;Lamb 0.15.0 makes upgrades explicit and safer. Page views no longer write to the database, and imported videos now play. It also removes several old entry points, so read the breaking changes before you upgrade from 0.14.0.&lt;/p&gt;
-&lt;h2&gt;&lt;g-emoji class="g-emoji" alias="warning"&gt;⚠️&lt;/g-emoji&gt; Breaking changes&lt;/h2&gt;
+&lt;h2&gt;⚠️ Breaking changes&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;Lamb needs PHP 8.4.1 or later. PHP 8.4.0 fails Composer's platform check.&lt;/li&gt;
 &lt;li&gt;One-time data migrations no longer run on boot. &lt;code&gt;bin/upgrade&lt;/code&gt; runs &lt;code&gt;bin/lamb migrate&lt;/code&gt; for you. Any other upgrade path needs it run by hand once.&lt;/li&gt;
@@ -819,7 +819,7 @@ park version&lt;/pre&gt;&lt;/div&gt;
     <updated>2026-10-27T23:31:13Z</updated>
     <summary>Self-hosted PHP microblogging platform with SQLite storage, Micropub, and full-text search</summary>
     <content type="html">&lt;p&gt;Second release candidate for 0.15.0. Since rc1, upgrades run their one-time data migrations as an explicit step, page views no longer write to the database, imported videos now play, and the Docker Compose install works again.&lt;/p&gt;
-&lt;h2&gt;&lt;g-emoji class="g-emoji" alias="warning"&gt;⚠️&lt;/g-emoji&gt; Breaking changes&lt;/h2&gt;
+&lt;h2&gt;⚠️ Breaking changes&lt;/h2&gt;
 &lt;p&gt;These are new since rc1:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;A &lt;code&gt;config.ini&lt;/code&gt; in the app root is no longer read on first run. Configure the site at &lt;code&gt;/settings&lt;/code&gt;.&lt;/li&gt;
@@ -2760,7 +2760,7 @@ make install &lt;span class="pl-k"&gt;&amp;amp;&amp;amp;&lt;/span&gt; make insta
     <updated>2026-09-09T09:42:48Z</updated>
     <summary>Self-hosted PHP microblogging platform with SQLite storage, Micropub, and full-text search</summary>
     <content type="html">&lt;p&gt;First release candidate for 0.15.0. The theme is authoring and media: drafts survive a reload, phones can attach photos directly, and uploads render responsively.&lt;/p&gt;
-&lt;h2&gt;&lt;g-emoji class="g-emoji" alias="warning"&gt;⚠️&lt;/g-emoji&gt; Breaking changes&lt;/h2&gt;
+&lt;h2&gt;⚠️ Breaking changes&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;The &lt;code&gt;import-wordpress.php&lt;/code&gt;, &lt;code&gt;import-known.php&lt;/code&gt; and &lt;code&gt;import-lamb.php&lt;/code&gt; shims are removed. Run &lt;code&gt;bin/lamb import &amp;lt;wordpress|known|lamb&amp;gt; &amp;lt;path&amp;gt;&lt;/code&gt; instead; the flags and output are the same.&lt;/li&gt;
 &lt;li&gt;A theme's &lt;code&gt;feed.php&lt;/code&gt; or &lt;code&gt;feed_json.php&lt;/code&gt; override is no longer read. Lamb's built-in feeds are used; delete the file from your theme.&lt;/li&gt;
