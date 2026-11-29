@@ -1,5 +1,6 @@
 # GitHub Pages config (renders README.md as the site index and serves the releases feed).
 title: Sander van Dragt
+tagline: Senior Web Engineer   # used in the browser tab title
 description: Senior Web Engineer building tools for indie publishing and the semantic web, in PHP, Python and Go.
 exclude:
   - CLAUDE.md
