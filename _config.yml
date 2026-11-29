@@ -2,7 +2,7 @@
 # Pages is kept for the releases feed (releases.atom / .html / .xsl).
 exclude:
   - CLAUDE.md
-  - ABOUT.md
+  - docs
   - scripts
 defaults:
   - scope: { path: README.md }

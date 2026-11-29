@@ -8,7 +8,7 @@ GitHub profile README repo (`svandragt/svandragt`) — the special repo whose `R
 
 ## Architecture
 
-`ABOUT.md` is the human-facing overview of this repo — keep it in sync when the architecture below changes.
+Human-facing docs live in `docs/` (one file per system: profile, releases feed, automation) — keep them in sync when the architecture below changes.
 
 
 - `README.md` — the profile page content. Two blocks are generated, not hand-edited: `<!-- RELEASES-LIST:START/END -->` and `<!-- BLOG-POST-LIST:START/END -->`.
