@@ -21,11 +21,11 @@ Senior Web Engineer [@humanmade](https://github.com/humanmade). I build tools fo
 
 ### 📡 Latest from my blog
 <!-- BLOG-POST-LIST:START -->
+- 2026-12-12 — [WordPress starter with tested updates](https://vandragt.com/wordpress-starter-with-tested-updates)
+- 2026-12-12 — [I followed some new folks in the fediverse based on the podcasts I enjoy. Interesting overlap between enjoying podcasts, reading personal websites in…](https://vandragt.com/status/947)
 - 2026-12-05 — [Still one of the best gaming soundtracks off all time: Rockstar presents: Table Tennis OST . Enjoy!](https://vandragt.com/status/946)
 - 2026-12-03 — [Wrote a microblog app in Laravel Go and then in plain Go and evaluated the two and basically Laravel would be a better fit for framework heavier proje…](https://vandragt.com/status/944)
 - 2026-11-29 — [#Lamb now supports personal modules and themes. I’m running both! Installed just by moving the files in place.](https://vandragt.com/status/943)
-- 2026-11-28 — [It makes no sense to defend software freedom and then look down on someone who decides to use a system different from ours. Stefano Marinelli](https://vandragt.com/status/941)
-- 2026-11-20 — [The website for Folio is live: Markdown tasks, with a live preview. https://folio.vandragt.com/ Write markdown in the editor and the rendered task lis…](https://vandragt.com/status/940)
 <!-- BLOG-POST-LIST:END -->
 
 ---

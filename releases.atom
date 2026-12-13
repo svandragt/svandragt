@@ -6,8 +6,25 @@
   <link rel="self" href="https://svandragt.github.io/svandragt/releases.atom"/>
   <link rel="alternate" href="https://github.com/svandragt"/>
   <id>https://svandragt.github.io/svandragt/releases.atom</id>
-  <updated>2026-11-21T11:31:17Z</updated>
+  <updated>2026-12-12T12:28:47Z</updated>
   <author><name>svandragt</name></author>
+  <entry>
+    <title>wp-autoupdate-example v1.1.0 — Public WordPress starter</title>
+    <link rel="alternate" href="https://github.com/svandragt/wp-autoupdate-example/releases/tag/v1.1.0"/>
+    <id>https://github.com/svandragt/wp-autoupdate-example/releases/tag/v1.1.0</id>
+    <published>2026-12-12T12:28:47Z</published>
+    <updated>2026-12-12T12:28:47Z</updated>
+    <summary>WordPress starter template for multisite and single sites. Composer manages dependencies. GitHub Actions tests nightly updates and checks for security advisories hourly.</summary>
+    <content type="html">&lt;p&gt;Start a private WordPress project with Composer-managed dependencies, nightly tested updates and hourly security checks. Subdirectory multisite is the default. Single sites are supported too.&lt;/p&gt;
+&lt;h3&gt;Changes since v1.0.0&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Choose a custom content directory once before installation with &lt;code&gt;python3 bin/rename-content.py app&lt;/code&gt;. The default remains &lt;code&gt;wp-content&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Added a feature guide, a private vulnerability reporting policy and GPL-2.0-or-later licensing for the template and example plugins.&lt;/li&gt;
+&lt;li&gt;Removed references to private companion projects.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Existing sites can keep their current paths. Create a private copy before adding commercial ZIPs. Repository settings require separate setup. Deployment and backups remain site-specific.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/svandragt/wp-autoupdate-example/blob/v1.1.0/docs/setup.md"&gt;Setup&lt;/a&gt; · &lt;a href="https://github.com/svandragt/wp-autoupdate-example/blob/v1.1.0/docs/maintenance.md"&gt;Maintenance&lt;/a&gt; · &lt;a href="https://github.com/svandragt/wp-autoupdate-example/compare/v1.0.0...v1.1.0"&gt;Changes&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>park v1.3.0</title>
     <link rel="alternate" href="https://github.com/svandragt/park/releases/tag/v1.3.0"/>
@@ -3383,92 +3400,5 @@ and in reply links.&lt;/li&gt;
     <updated>2026-08-17T12:26:32Z</updated>
     <summary>Bash tools that alert when Jottacloud sync stalls and diagnose sync and backup issues</summary>
     <content type="html">&lt;p&gt;initial release&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>lamb 0.13.0-rc1</title>
-    <link rel="alternate" href="https://github.com/svandragt/lamb/releases/tag/0.13.0-rc1"/>
-    <id>https://github.com/svandragt/lamb/releases/tag/0.13.0-rc1</id>
-    <published>2026-08-16T14:30:10Z</published>
-    <updated>2026-08-21T13:31:12Z</updated>
-    <summary>Self-hosted PHP microblogging platform with SQLite storage, Micropub, and full-text search</summary>
-    <content type="html">&lt;p&gt;A release candidate for 0.13.0. Try it on a test install before you put it on&lt;br&gt;
-a site you care about, and report anything that looks wrong.&lt;/p&gt;
-&lt;p&gt;The headline is that you can now get your content out of Lamb and back into it:&lt;br&gt;
-a full site export, and importers that read it back. Login also gets a&lt;br&gt;
-brute-force throttle, and Micropub gains several fixes.&lt;/p&gt;
-&lt;h2&gt;Upgrade notes&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Lamb now needs PHP 8.4 or newer&lt;/strong&gt; (8.4 and 8.5 are supported). Upgrade PHP&lt;br&gt;
-before you pull this release — on an older PHP the site will not start.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;The importers are behind an experimental flag.&lt;/strong&gt; Set&lt;br&gt;
-&lt;code&gt;experimental_features = true&lt;/code&gt; in Settings to use the WordPress, Known, or&lt;br&gt;
-Lamb importers. The flag resets itself to &lt;code&gt;false&lt;/code&gt; when the set of&lt;br&gt;
-experimental features changes, so you opt in again rather than silently&lt;br&gt;
-covering something new.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Micropub &lt;code&gt;q=config&lt;/code&gt; now needs a token.&lt;/strong&gt; A client that queried it without&lt;br&gt;
-one gets a &lt;code&gt;401&lt;/code&gt; — the spec requires the token, and it was leaking your&lt;br&gt;
-configuration to anonymous callers.&lt;/li&gt;
-&lt;li&gt;Docker users need to do nothing: the release image now serves as &lt;code&gt;www-data&lt;/code&gt;&lt;br&gt;
-instead of root, and fixes the ownership of existing volumes on first start.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Added&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Export your site.&lt;/strong&gt; &lt;code&gt;/export&lt;/code&gt; (login required) downloads the whole blog as&lt;br&gt;
-a zip of Markdown files plus a JSON manifest and your uploaded assets.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Import a Lamb export.&lt;/strong&gt; &lt;code&gt;php import-lamb.php &amp;lt;archive&amp;gt;&lt;/code&gt; restores an export&lt;br&gt;
-into an install — for moving hosts, or seeding a test copy from live.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Import from Known.&lt;/strong&gt; A CLI importer for a Known site, alongside the&lt;br&gt;
-existing WordPress one.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;code&gt;--replace&lt;/code&gt; for the importers.&lt;/strong&gt; Re-run an import over posts you brought in&lt;br&gt;
-before instead of skipping them.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Login brute-force throttle.&lt;/strong&gt; After repeated failed logins from one&lt;br&gt;
-address, further attempts are refused for a while with a &lt;code&gt;429&lt;/code&gt;. The check&lt;br&gt;
-runs before the password is hashed, so a flood costs the server nothing.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Micropub clients get a useful reply on create.&lt;/strong&gt; A &lt;code&gt;201&lt;/code&gt; now carries a JSON&lt;br&gt;
-body with the new post's permalink, plus preview and edit URLs.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;code&gt;in-reply-to&lt;/code&gt; survives the round trip.&lt;/strong&gt; Replies keep their context through&lt;br&gt;
-the feeds and through every Micropub property path.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;&lt;code&gt;LAMB_MAX_UPLOAD_PIXELS&lt;/code&gt;.&lt;/strong&gt; Lower the ceiling on how large an image the&lt;br&gt;
-WebP conversion will decode, for a memory-constrained host.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Changed&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Preview links and private pages tell search engines not to index them.&lt;/li&gt;
-&lt;li&gt;Menu pages no longer clutter search results and tag listings.&lt;/li&gt;
-&lt;li&gt;Feed ingestion tracks the newest item it has seen rather than the clock, so a&lt;br&gt;
-slow or backdated feed no longer loses items.&lt;/li&gt;
-&lt;li&gt;Images reserve their space before they load, so the page stops jumping.&lt;/li&gt;
-&lt;li&gt;The release Docker image drops root and serves as &lt;code&gt;www-data&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;make-password.php&lt;/code&gt; refuses to overwrite an existing &lt;code&gt;.env&lt;/code&gt;. Pass &lt;code&gt;--force&lt;/code&gt;&lt;br&gt;
-if you really mean to replace it.&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;bin/upgrade&lt;/code&gt; explains itself when it stops on a checkout owned by another&lt;br&gt;
-user, instead of failing quietly and leaving you on the old version.&lt;/li&gt;
-&lt;li&gt;Logging in with &lt;code&gt;LAMB_LOGIN_PASSWORD&lt;/code&gt; unset now says the password is not&lt;br&gt;
-configured, instead of reporting a wrong password.&lt;/li&gt;
-&lt;li&gt;Setting &lt;code&gt;site_url&lt;/code&gt; to a URL with a path now warns you. Lamb serves from the&lt;br&gt;
-root of a domain; the path was being discarded silently.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Fixed&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Micropub updates.&lt;/strong&gt; An update no longer drops the post's front matter, and&lt;br&gt;
-a failed update no longer reports success.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;The post editor.&lt;/strong&gt; Editing a post no longer mangles the body, and a saved&lt;br&gt;
-post is stamped with the current render version.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Rejected image uploads.&lt;/strong&gt; The error message no longer gets pasted into the&lt;br&gt;
-post you were writing; you see why it was refused.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Malformed Micropub updates&lt;/strong&gt; are refused with an error instead of a 500.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;OpenGraph timestamps&lt;/strong&gt; were swapped, so scrapers read a post's edit time as&lt;br&gt;
-its publication date.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;The 404 page&lt;/strong&gt; showed a raw HTTP status line as its title and offered a&lt;br&gt;
-search for "404".&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Imported hashtags&lt;/strong&gt; arrived escaped and duplicated.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Known imports&lt;/strong&gt; kept &lt;code&gt;&amp;lt;wbr&amp;gt;&lt;/code&gt; layout hints in the text and lost the slugs of&lt;br&gt;
-status posts.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;A DNS-rebinding hole in outbound fetches.&lt;/strong&gt; Webmention and feed requests&lt;br&gt;
-now connect to the address that was checked, so a hostile host cannot swap it&lt;br&gt;
-for an internal one between the check and the request.&lt;/li&gt;
-&lt;li&gt;WebP conversion no longer buffers the image twice, so a large upload needs&lt;br&gt;
-less memory to convert.&lt;/li&gt;
-&lt;/ul&gt;</content>
   </entry>
 </feed>
