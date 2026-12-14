@@ -21,11 +21,11 @@ Senior Web Engineer [@humanmade](https://github.com/humanmade). I build tools fo
 
 ### 📡 Latest from my blog
 <!-- BLOG-POST-LIST:START -->
+- 2026-12-13 — [So I long wished for a chore tracker that learned how much time passed between me doing the same task again so that it could remind me based on habits…](https://vandragt.com/status/949)
 - 2026-12-12 — [WordPress starter with tested updates](https://vandragt.com/wordpress-starter-with-tested-updates)
 - 2026-12-12 — [I followed some new folks in the fediverse based on the podcasts I enjoy. Interesting overlap between enjoying podcasts, reading personal websites in…](https://vandragt.com/status/947)
 - 2026-12-05 — [Still one of the best gaming soundtracks off all time: Rockstar presents: Table Tennis OST . Enjoy!](https://vandragt.com/status/946)
 - 2026-12-03 — [Wrote a microblog app in Laravel Go and then in plain Go and evaluated the two and basically Laravel would be a better fit for framework heavier proje…](https://vandragt.com/status/944)
-- 2026-11-29 — [#Lamb now supports personal modules and themes. I’m running both! Installed just by moving the files in place.](https://vandragt.com/status/943)
 <!-- BLOG-POST-LIST:END -->
 
 ---
