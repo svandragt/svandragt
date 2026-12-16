@@ -21,11 +21,11 @@ Senior Web Engineer [@humanmade](https://github.com/humanmade). I build tools fo
 
 ### 📡 Latest from my blog
 <!-- BLOG-POST-LIST:START -->
+- 2026-12-15 — [Wake me up when LLMs can sort my socks for me.](https://vandragt.com/status/952)
+- 2026-12-15 — [Instead of creating an open-source PR, why not leave a review recommendation instead.](https://vandragt.com/status/951)
 - 2026-12-14 — [On my personal domain I track traffic extracted from anonymised access logs only and every week traffic goes down by roughly 13% as long as I’ve track…](https://vandragt.com/status/950)
 - 2026-12-13 — [So I long wished for a chore tracker that learned how much time passed between me doing the same task again so that it could remind me based on habits…](https://vandragt.com/status/949)
 - 2026-12-12 — [WordPress starter with tested updates](https://vandragt.com/wordpress-starter-with-tested-updates)
-- 2026-12-12 — [I followed some new folks in the fediverse based on the podcasts I enjoy. Interesting overlap between enjoying podcasts, reading personal websites in…](https://vandragt.com/status/947)
-- 2026-12-05 — [Still one of the best gaming soundtracks off all time: Rockstar presents: Table Tennis OST . Enjoy!](https://vandragt.com/status/946)
 <!-- BLOG-POST-LIST:END -->
 
 ---
