@@ -21,11 +21,11 @@ Senior Web Engineer [@humanmade](https://github.com/humanmade). I build tools fo
 
 ### 📡 Latest from my blog
 <!-- BLOG-POST-LIST:START -->
+- 2026-12-16 — [Asked codex to help optimise a game for mobile. We agreed on a plan. It didn’t say build a second html based renderer syncing state from my godot game…](https://vandragt.com/status/954)
+- 2026-12-16 — [Publish a feed? #DailyFeed now checks your feed for the problems that make readers miss posts. Enter the address of your feed, or of your website, to…](https://vandragt.com/status/953)
 - 2026-12-15 — [Wake me up when LLMs can sort my socks for me.](https://vandragt.com/status/952)
 - 2026-12-15 — [Instead of creating an open-source PR, why not leave a review recommendation instead.](https://vandragt.com/status/951)
 - 2026-12-14 — [On my personal domain I track traffic extracted from anonymised access logs only and every week traffic goes down by roughly 13% as long as I’ve track…](https://vandragt.com/status/950)
-- 2026-12-13 — [So I long wished for a chore tracker that learned how much time passed between me doing the same task again so that it could remind me based on habits…](https://vandragt.com/status/949)
-- 2026-12-12 — [WordPress starter with tested updates](https://vandragt.com/wordpress-starter-with-tested-updates)
 <!-- BLOG-POST-LIST:END -->
 
 ---
