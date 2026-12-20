@@ -10,7 +10,7 @@ Senior Web Engineer [@humanmade](https://github.com/humanmade). I build tools fo
 [![Releases feed](https://img.shields.io/badge/releases-Atom%20feed-orange?logo=rss&logoColor=white)](https://svandragt.github.io/svandragt/releases.html)
 
 <!-- RELEASES-LIST:START -->
-- 2026-11-21 — [park v1.3.0](https://github.com/svandragt/park/releases/tag/v1.3.0)
+- 2026-12-19 — [park v1.4.0](https://github.com/svandragt/park/releases/tag/v1.4.0)
 - 2026-11-14 — [lamb 0.16.0](https://github.com/svandragt/lamb/releases/tag/0.16.0)
 - 2026-11-01 — [streamcables v0.3.0](https://github.com/svandragt/streamcables/releases/tag/v0.3.0)
 - 2026-11-01 — [fafi 0.3.1](https://github.com/svandragt/fafi/releases/tag/0.3.1)
@@ -21,11 +21,11 @@ Senior Web Engineer [@humanmade](https://github.com/humanmade). I build tools fo
 
 ### 📡 Latest from my blog
 <!-- BLOG-POST-LIST:START -->
+- 2026-12-19 — [Added some instructions to my LLM system about preventing over-engineering: before raising a new problem check if we have evidence we hit the issue an…](https://vandragt.com/status/955)
 - 2026-12-16 — [Asked codex to help optimise a game for mobile. We agreed on a plan. It didn’t say build a second html based renderer syncing state from my godot game…](https://vandragt.com/status/954)
 - 2026-12-16 — [Publish a feed? #DailyFeed now checks your feed for the problems that make readers miss posts. Enter the address of your feed, or of your website, to…](https://vandragt.com/status/953)
 - 2026-12-15 — [Wake me up when LLMs can sort my socks for me.](https://vandragt.com/status/952)
 - 2026-12-15 — [Instead of creating an open-source PR, why not leave a review recommendation instead.](https://vandragt.com/status/951)
-- 2026-12-14 — [On my personal domain I track traffic extracted from anonymised access logs only and every week traffic goes down by roughly 13% as long as I’ve track…](https://vandragt.com/status/950)
 <!-- BLOG-POST-LIST:END -->
 
 ---

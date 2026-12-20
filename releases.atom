@@ -6,8 +6,67 @@
   <link rel="self" href="https://svandragt.github.io/svandragt/releases.atom"/>
   <link rel="alternate" href="https://github.com/svandragt"/>
   <id>https://svandragt.github.io/svandragt/releases.atom</id>
-  <updated>2026-12-12T12:28:47Z</updated>
+  <updated>2026-12-19T21:36:15Z</updated>
   <author><name>svandragt</name></author>
+  <entry>
+    <title>park v1.4.0</title>
+    <link rel="alternate" href="https://github.com/svandragt/park/releases/tag/v1.4.0"/>
+    <id>https://github.com/svandragt/park/releases/tag/v1.4.0</id>
+    <published>2026-12-19T21:36:15Z</published>
+    <updated>2026-12-19T21:36:15Z</updated>
+    <summary>CLI tool backed by SQLite for saving and recalling work context across repos and machines</summary>
+    <content type="html">&lt;p&gt;park v1.4.0 lets sessions claim the items they work on, reminds you of items that are due, and gives tests a database that never touches your real items.&lt;/p&gt;
+&lt;h2&gt;Highlights&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;park claim&lt;/code&gt; marks an item as taken, so other sessions see who holds it and leave it alone.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;park add --due&lt;/code&gt; and &lt;code&gt;park edit --due&lt;/code&gt; set a date, and the session hook lists items that are due or overdue first.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;PARK_SCRATCH_DB&lt;/code&gt; points park at a throwaway database that ignores &lt;code&gt;PARK_SYNC_DIR&lt;/code&gt;, so test items never reach your real items.&lt;/li&gt;
+&lt;li&gt;The session hook ranks items on your current branch and its ticket key above the rest.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;park stats&lt;/code&gt; counts archived items as well as resolved ones.&lt;/li&gt;
+&lt;li&gt;Two park commands that start at the same time after an upgrade no longer fail.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Upgrade&lt;/h2&gt;
+&lt;div class="highlight highlight-source-shell notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="go install github.com/svandragt/park@v1.4.0
+park version"&gt;&lt;pre&gt;go install github.com/svandragt/park@v1.4.0
+park version&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;If you sync across machines with &lt;code&gt;PARK_SYNC_DIR&lt;/code&gt;, run this once on each machine after upgrading:&lt;/p&gt;
+&lt;div class="highlight highlight-source-shell notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="park rebuild --yes"&gt;&lt;pre&gt;park rebuild --yes&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;This release fixes the sync fold dropping edits made in the same second as an earlier one. The rebuild reapplies the logs, so each machine picks up the edits it missed.&lt;/p&gt;
+&lt;p&gt;If &lt;code&gt;park version&lt;/code&gt; does not print &lt;code&gt;v1.4.0&lt;/code&gt;, another &lt;code&gt;park&lt;/code&gt; comes earlier on your &lt;code&gt;PATH&lt;/code&gt;. Check it with &lt;code&gt;command -v park&lt;/code&gt;.&lt;/p&gt;
+&lt;h2&gt;Details&lt;/h2&gt;
+&lt;h3&gt;Claims&lt;/h3&gt;
+&lt;p&gt;&lt;code&gt;park claim &amp;lt;id&amp;gt; &amp;lt;link&amp;gt;&lt;/code&gt; stores a link, such as a PR or a thread, on an active item. The session hook shows the claim next to the item, so another session sees that the item is taken. &lt;code&gt;park unclaim &amp;lt;id&amp;gt;&lt;/code&gt; removes it, and &lt;code&gt;park done&lt;/code&gt; and &lt;code&gt;park archive&lt;/code&gt; clear it.&lt;/p&gt;
+&lt;p&gt;A claim stays only on an active item. If an item is resolved or archived on one machine while another machine claims it, the claim is dropped on every machine. &lt;code&gt;park claim&lt;/code&gt; refuses an item that another claim already holds. Use &lt;code&gt;park edit &amp;lt;id&amp;gt; --claim &amp;lt;link&amp;gt;&lt;/code&gt; to replace a claim on purpose.&lt;/p&gt;
+&lt;h3&gt;Due dates&lt;/h3&gt;
+&lt;p&gt;An item with a due date of today or earlier moves to a &lt;code&gt;Due:&lt;/code&gt; block at the top of the session hook, which shows the five most overdue. An item due later ranks last until its date. To be reminded in every repository, file the item with no remote: &lt;code&gt;park edit &amp;lt;id&amp;gt; --remote ""&lt;/code&gt;.&lt;/p&gt;
+&lt;h3&gt;Throwaway databases&lt;/h3&gt;
+&lt;p&gt;Set &lt;code&gt;PARK_SCRATCH_DB=/tmp/park-test.db&lt;/code&gt; to try park or run tests. park then reads and writes only that file. It reads no sync logs and writes none, and &lt;code&gt;park sync-seed&lt;/code&gt; and &lt;code&gt;park rebuild&lt;/code&gt; refuse to run.&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;PARK_DB&lt;/code&gt; still syncs while &lt;code&gt;PARK_SYNC_DIR&lt;/code&gt; is set, because &lt;code&gt;park migrate&lt;/code&gt; uses it for your real database. Don't use &lt;code&gt;PARK_DB&lt;/code&gt; for a test.&lt;/p&gt;
+&lt;h2&gt;How we checked&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;go test ./...&lt;/code&gt; and &lt;code&gt;go vet ./...&lt;/code&gt; pass on the release commit, and CI runs the tests on every push to &lt;code&gt;main&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;An end-to-end test runs park with a scratch database and a sync folder, and checks that the sync log does not change.&lt;/li&gt;
+&lt;li&gt;Against a real sync folder, a scratch &lt;code&gt;park add&lt;/code&gt; left the device's log with the same checksum before and after.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Known gaps&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;A machine on an older park ignores &lt;code&gt;PARK_SCRATCH_DB&lt;/code&gt; and writes test items to the real database. Upgrade every machine that shares a sync folder.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;park unclaim&lt;/code&gt; clears any claim. If two sessions change the same claim within seconds, one can clear the other's.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Pull requests merged&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7126817435" data-permission-text="Title is private" data-url="https://github.com/svandragt/park/issues/33" data-hovercard-type="pull_request" data-hovercard-url="/svandragt/park/pull/33/hovercard" href="https://github.com/svandragt/park/pull/33"&gt;#33&lt;/a&gt; (Keep claims off closed items when writes race)&lt;/li&gt;
+&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7126149582" data-permission-text="Title is private" data-url="https://github.com/svandragt/park/issues/32" data-hovercard-type="pull_request" data-hovercard-url="/svandragt/park/pull/32/hovercard" href="https://github.com/svandragt/park/pull/32"&gt;#32&lt;/a&gt; (Add PARK_SCRATCH_DB so throwaway databases skip sync)&lt;/li&gt;
+&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="7125316166" data-permission-text="Title is private" data-url="https://github.com/svandragt/park/issues/31" data-hovercard-type="pull_request" data-hovercard-url="/svandragt/park/pull/31/hovercard" href="https://github.com/svandragt/park/pull/31"&gt;#31&lt;/a&gt; (Ask for evidence before parking a side finding)&lt;/li&gt;
+&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6919875440" data-permission-text="Title is private" data-url="https://github.com/svandragt/park/issues/30" data-hovercard-type="pull_request" data-hovercard-url="/svandragt/park/pull/30/hovercard" href="https://github.com/svandragt/park/pull/30"&gt;#30&lt;/a&gt; (Add park claim so sessions skip items another session is working on)&lt;/li&gt;
+&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6702640031" data-permission-text="Title is private" data-url="https://github.com/svandragt/park/issues/28" data-hovercard-type="pull_request" data-hovercard-url="/svandragt/park/pull/28/hovercard" href="https://github.com/svandragt/park/pull/28"&gt;#28&lt;/a&gt; (Surface due reminders at session start)&lt;/li&gt;
+&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6685580624" data-permission-text="Title is private" data-url="https://github.com/svandragt/park/issues/26" data-hovercard-type="pull_request" data-hovercard-url="/svandragt/park/pull/26/hovercard" href="https://github.com/svandragt/park/pull/26"&gt;#26&lt;/a&gt; (Tell agents to always set a park item's type)&lt;/li&gt;
+&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6661857905" data-permission-text="Title is private" data-url="https://github.com/svandragt/park/issues/25" data-hovercard-type="pull_request" data-hovercard-url="/svandragt/park/pull/25/hovercard" href="https://github.com/svandragt/park/pull/25"&gt;#25&lt;/a&gt; (Fix sync setup in the README and park skill, and add an AGENTS.md rule)&lt;/li&gt;
+&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6528366029" data-permission-text="Title is private" data-url="https://github.com/svandragt/park/issues/24" data-hovercard-type="pull_request" data-hovercard-url="/svandragt/park/pull/24/hovercard" href="https://github.com/svandragt/park/pull/24"&gt;#24&lt;/a&gt; (Add GPL-3.0 licence)&lt;/li&gt;
+&lt;li&gt;&lt;a class="issue-link js-issue-link" data-error-text="Failed to load title" data-id="6519073660" data-permission-text="Title is private" data-url="https://github.com/svandragt/park/issues/23" data-hovercard-type="pull_request" data-hovercard-url="/svandragt/park/pull/23/hovercard" href="https://github.com/svandragt/park/pull/23"&gt;#23&lt;/a&gt; (Add the getting-started site for GitHub Pages)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class="commit-link" href="https://github.com/svandragt/park/compare/v1.3.0...v1.4.0"&gt;&lt;tt&gt;v1.3.0...v1.4.0&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>wp-autoupdate-example v1.1.0 — Public WordPress starter</title>
     <link rel="alternate" href="https://github.com/svandragt/wp-autoupdate-example/releases/tag/v1.1.0"/>
@@ -3391,14 +3450,5 @@ and in reply links.&lt;/li&gt;
 &lt;p&gt;About 1.7s per pass, down from 8.9s. One &lt;code&gt;journalctl&lt;/code&gt; read per window instead of two, and a 4h error window rather than 24h — still wider than the slowest retry that matters, since backup scans are hourly.&lt;/p&gt;
 &lt;h2&gt;Known&lt;/h2&gt;
 &lt;p&gt;A directory whose name contains a control character cannot be backed up, and deleting it leaves jottad retrying a remote delete for ever with no client-side escape. Filed upstream as &lt;a href="https://github.com/jotta/jotta-cli-issues/issues/228" data-hovercard-type="issue" data-hovercard-url="/jotta/jotta-cli-issues/issues/228/hovercard"&gt;jotta-cli-issues#228&lt;/a&gt;. &lt;code&gt;CLAUDE.md&lt;/code&gt; lists the five remedies that were tried and ruled out.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>jotta-tools 0.1</title>
-    <link rel="alternate" href="https://github.com/svandragt/jotta-tools/releases/tag/0.1"/>
-    <id>https://github.com/svandragt/jotta-tools/releases/tag/0.1</id>
-    <published>2026-08-17T12:26:32Z</published>
-    <updated>2026-08-17T12:26:32Z</updated>
-    <summary>Bash tools that alert when Jottacloud sync stalls and diagnose sync and backup issues</summary>
-    <content type="html">&lt;p&gt;initial release&lt;/p&gt;</content>
   </entry>
 </feed>
