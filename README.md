@@ -21,11 +21,11 @@ Senior Web Engineer [@humanmade](https://github.com/humanmade). I build tools fo
 
 ### 📡 Latest from my blog
 <!-- BLOG-POST-LIST:START -->
+- 2026-12-26 — [Think I fixed the olde #iOS fat-fingering keyboard issue by disabling character preview and predictive text. This makes the keyboard area visually mor…](https://vandragt.com/status/960)
+- 2026-12-26 — [A simple #ciplang counter app for something I’m working on. type Counter public count : Integer = 0 function increment ( ) returns Counter return self…](https://vandragt.com/status/959)
 - 2026-12-23 — [Hello, world! action main ( ) print ( ' Hello, world! ' ) #projects #ciplang](https://vandragt.com/status/958)
 - 2026-12-21 — [Dailyfeed my digital morning paper, now handles posts without titles much nicer. #projects #dailyfeed](https://vandragt.com/status/957)
 - 2026-12-20 — [Lost an earbud. Found it in the washing machine! But still works and charges fine. Wouldn’t recommend it though!](https://vandragt.com/status/956)
-- 2026-12-19 — [Added some instructions to my LLM system about preventing over-engineering: before raising a new problem check if we have evidence we hit the issue an…](https://vandragt.com/status/955)
-- 2026-12-16 — [Asked codex to help optimise a game for mobile. We agreed on a plan. It didn’t say build a second html based renderer syncing state from my godot game…](https://vandragt.com/status/954)
 <!-- BLOG-POST-LIST:END -->
 
 ---
