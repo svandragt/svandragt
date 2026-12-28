@@ -6,8 +6,68 @@
   <link rel="self" href="https://svandragt.github.io/svandragt/releases.atom"/>
   <link rel="alternate" href="https://github.com/svandragt"/>
   <id>https://svandragt.github.io/svandragt/releases.atom</id>
-  <updated>2026-12-19T21:36:15Z</updated>
+  <updated>2026-12-27T22:57:47Z</updated>
   <author><name>svandragt</name></author>
+  <entry>
+    <title>pagefeedback Pagefeedback v0.1.0</title>
+    <link rel="alternate" href="https://github.com/svandragt/pagefeedback/releases/tag/v0.1.0"/>
+    <id>https://github.com/svandragt/pagefeedback/releases/tag/v0.1.0</id>
+    <published>2026-12-27T22:57:47Z</published>
+    <updated>2026-12-27T22:57:47Z</updated>
+    <summary>Find out which pages visitors find helpful and why. A self-hosted feedback widget and dashboard built with Cip, Svelte and SQLite. Works on static sites.</summary>
+    <content type="html">&lt;h2&gt;Highlights&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Collect votes and optional comments on any site, including static pages.&lt;/li&gt;
+&lt;li&gt;Compare changes in positive and negative feedback across pages.&lt;/li&gt;
+&lt;li&gt;Run the Linux x86-64 server without installing Cip.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;First installation&lt;/h2&gt;
+&lt;p&gt;Download &lt;code&gt;pagefeedback-v0.1.0-linux-amd64.tar.gz&lt;/code&gt; and &lt;code&gt;SHA256SUMS&lt;/code&gt; into an empty directory. The archive includes the server, dashboard, widget and local nginx example. The separate &lt;code&gt;pagefeedback-linux-amd64&lt;/code&gt; download contains only the server.&lt;/p&gt;
+&lt;p&gt;On Ubuntu 24.04, install the runtime and local example tools, then verify and unpack the archive.&lt;/p&gt;
+&lt;div class="highlight highlight-source-shell notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="sudo apt install libsqlite3-0 nginx openssl
+grep '  pagefeedback-v0.1.0-linux-amd64.tar.gz$' SHA256SUMS | sha256sum -c - &amp;amp;&amp;amp;
+  tar -xzf pagefeedback-v0.1.0-linux-amd64.tar.gz
+./pagefeedback --help
+mkdir -p .local/logs
+printf http://127.0.0.1:18733 &amp;gt; .local/dashboard-origin
+printf 'owner:%s\n' &amp;quot;$(openssl passwd -apr1 local-test)&amp;quot; &amp;gt; .local/passwd
+(cd .local &amp;amp;&amp;amp; ../pagefeedback)"&gt;&lt;pre&gt;sudo apt install libsqlite3-0 nginx openssl
+grep &lt;span class="pl-s"&gt;&lt;span class="pl-pds"&gt;'&lt;/span&gt;  pagefeedback-v0.1.0-linux-amd64.tar.gz$&lt;span class="pl-pds"&gt;'&lt;/span&gt;&lt;/span&gt; SHA256SUMS &lt;span class="pl-k"&gt;|&lt;/span&gt; sha256sum -c - &lt;span class="pl-k"&gt;&amp;amp;&amp;amp;&lt;/span&gt;
+  tar -xzf pagefeedback-v0.1.0-linux-amd64.tar.gz
+./pagefeedback --help
+mkdir -p .local/logs
+&lt;span class="pl-c1"&gt;printf&lt;/span&gt; http://127.0.0.1:18733 &lt;span class="pl-k"&gt;&amp;gt;&lt;/span&gt; .local/dashboard-origin
+&lt;span class="pl-c1"&gt;printf&lt;/span&gt; &lt;span class="pl-s"&gt;&lt;span class="pl-pds"&gt;'&lt;/span&gt;owner:%s\n&lt;span class="pl-pds"&gt;'&lt;/span&gt;&lt;/span&gt; &lt;span class="pl-s"&gt;&lt;span class="pl-pds"&gt;"&lt;/span&gt;&lt;span class="pl-s"&gt;&lt;span class="pl-pds"&gt;$(&lt;/span&gt;openssl passwd -apr1 local-test&lt;span class="pl-pds"&gt;)&lt;/span&gt;&lt;/span&gt;&lt;span class="pl-pds"&gt;"&lt;/span&gt;&lt;/span&gt; &lt;span class="pl-k"&gt;&amp;gt;&lt;/span&gt; .local/passwd
+(cd .local &lt;span class="pl-k"&gt;&amp;amp;&amp;amp;&lt;/span&gt; ../pagefeedback)&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;Continue with &lt;a href="https://github.com/svandragt/pagefeedback/blob/v0.1.0/README.md#3-start-the-local-proxy"&gt;step 3 of the local example&lt;/a&gt;. Use the test credentials only on your own machine. Before going live, follow the &lt;a href="https://github.com/svandragt/pagefeedback/blob/v0.1.0/README.md#hosting-requirements"&gt;hosting requirements&lt;/a&gt;.&lt;/p&gt;
+&lt;h2&gt;Details&lt;/h2&gt;
+&lt;p&gt;Visitors can change their vote during the browser session. Pagefeedback keeps individual votes and comments for 90 days and retains monthly totals.&lt;/p&gt;
+&lt;h2&gt;How we checked&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Check&lt;/th&gt;
+&lt;th&gt;Result&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Downloads&lt;/td&gt;
+&lt;td&gt;Both the binary and the archive passed SHA-256 verification locally.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Local installation&lt;/td&gt;
+&lt;td&gt;Chromium registered the first site, submitted a vote, added a reason and changed the vote.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Retention&lt;/td&gt;
+&lt;td&gt;Monthly totals remained correct across two server restarts.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2&gt;Known gaps&lt;/h2&gt;
+&lt;p&gt;This build targets Linux x86-64 with glibc 2.34 or later and SQLite 3.37 or later. Building from source still requires access to the private Cip repository.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>park v1.4.0</title>
     <link rel="alternate" href="https://github.com/svandragt/park/releases/tag/v1.4.0"/>
@@ -3403,52 +3463,5 @@ and in reply links.&lt;/li&gt;
 &lt;ul&gt;
 &lt;li&gt;The Switchboard plug is renamed &lt;strong&gt;Window Behaviour&lt;/strong&gt; and gains a Shortcuts page alongside the existing Exclusions page.&lt;/li&gt;
 &lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>jotta-tools 0.2</title>
-    <link rel="alternate" href="https://github.com/svandragt/jotta-tools/releases/tag/0.2"/>
-    <id>https://github.com/svandragt/jotta-tools/releases/tag/0.2</id>
-    <published>2026-08-18T11:30:01Z</published>
-    <updated>2026-08-18T11:30:01Z</updated>
-    <summary>Bash tools that alert when Jottacloud sync stalls and diagnose sync and backup issues</summary>
-    <content type="html">&lt;p&gt;&lt;code&gt;sync-buddy&lt;/code&gt; is now &lt;code&gt;jotta-buddy&lt;/code&gt;, and reports on backup as well as sync.&lt;/p&gt;
-&lt;h2&gt;Breaking&lt;/h2&gt;
-&lt;p&gt;The script is renamed, so the old symlink is left dangling. After &lt;code&gt;make install&lt;/code&gt;, remove it:&lt;/p&gt;
-&lt;div class="highlight highlight-source-shell notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="rm -f ~/.local/bin/sync-buddy"&gt;&lt;pre&gt;rm -f &lt;span class="pl-k"&gt;~&lt;/span&gt;/.local/bin/sync-buddy&lt;/pre&gt;&lt;/div&gt;
-&lt;p&gt;Environment overrides move from &lt;code&gt;SYNC_BUDDY_*&lt;/code&gt; to &lt;code&gt;JOTTA_BUDDY_*&lt;/code&gt;. Anything unrecognised on the command line is now an error rather than a cue to start watch mode.&lt;/p&gt;
-&lt;h2&gt;Why the rename&lt;/h2&gt;
-&lt;p&gt;The name said sync while the tool had been reporting backup faults all along, in one undifferentiated list. That is how a correct sync verdict came to look like it contradicted the row beneath it: the clean pass was sync's, the error underneath it was backup's, and nothing said so.&lt;/p&gt;
-&lt;p&gt;Backup needs the attention more than sync does. Sync stops its event loop and goes quiet, so it fails loudly and you notice. Backup keeps cycling whatever happens, so it fails silently — a directory in this backup set had been unbackupable since March without a word about it anywhere.&lt;/p&gt;
-&lt;h2&gt;New&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;An &lt;code&gt;action&lt;/code&gt; line answering whether a person has to do anything. It cannot be settled by naming faults, since the next fault is always one nobody has seen, so it goes on recovery instead: a 421, a &lt;code&gt;DeadlineExceeded&lt;/code&gt; or a DNS timeout stops the loop and jottad restarts it within thirty seconds, while a case collision, a rejected name, a wedge or a stopped daemon wait for you.&lt;/li&gt;
-&lt;li&gt;A verdict per subsystem, from the only positive evidence each gives: a completed sync full-check, and a completed backup scan.&lt;/li&gt;
-&lt;li&gt;Errors ranked and reported inside each subsystem, so a red verdict always comes with a lead. One shared list let backup hold the only row going, and it is far noisier — measured on one machine, nine sync-scope errors including a loop-stop burst sat in the window while none of them appeared anywhere in the report.&lt;/li&gt;
-&lt;li&gt;Refreshes every 30 seconds by default via &lt;code&gt;watch(1)&lt;/code&gt;, with &lt;code&gt;--once&lt;/code&gt; for a single report. It only re-execs on a terminal, so timers and scripts still get an exit code.&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;--help&lt;/code&gt;, and the five &lt;code&gt;JOTTA_BUDDY_*&lt;/code&gt; overrides documented.&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;make check&lt;/code&gt;, covering the re-exec branch — which can recurse, or swallow the exit code the canary gates on, without either being visible in the source.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Fixed&lt;/h2&gt;
-&lt;p&gt;Five fields in &lt;code&gt;status --json&lt;/code&gt; read plausibly and mislead, all found by sampling while something was happening:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;.State.Uploading&lt;/code&gt; is an empty object with thousands of files in flight, so the transfer row had reported &lt;code&gt;idle&lt;/code&gt; through every upload since it was written. In-flight figures are in &lt;code&gt;.Sync.WorkingProgress&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;.Backup...Backups[].Uploading&lt;/code&gt; reports a delta and goes negative when idle.&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;.Backup...History&lt;/code&gt; lags by hours, so the backup verdict reads the log instead.&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;.Backup...Count&lt;/code&gt; reports a partial total mid-recount — 3.1 GiB seen against a real 211.8 GiB.&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;.Sync.RemoteCount&lt;/code&gt; is zero before the first listing, which read as an empty account on a fresh daemon.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Also:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;The errors row led with the newest &lt;em&gt;line&lt;/em&gt;, which a fault that retries forever wins every time it fires — so one chronic fault held the row and nothing new could get in. It now leads with the fault that started most recently, and shows both timestamps, so a single event and something failing all day no longer look alike.&lt;/li&gt;
-&lt;li&gt;Three exclusions were letting noise through: jottad renamed &lt;code&gt;not regular file&lt;/code&gt; to &lt;code&gt;unsupported file type&lt;/code&gt; (about 130k lines every four hours), a line ending &lt;code&gt;=&amp;gt; RESOLVED&lt;/code&gt; restated the error it cleared, and &lt;code&gt;localdb.found&lt;/code&gt; is informational. Each reached the filter only when a path happened to contain the word "error", which is what made them hard to spot.&lt;/li&gt;
-&lt;li&gt;Long messages elide in the middle rather than losing an end. The path is the actionable half and sits at the end, so clipping threw away the answer, and raising the line ceiling only moved the loss to whichever end fell outside it.&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;not local&lt;/code&gt; is withheld while the local count is stale, having read 14733 files "not local" when 10347 of them were sitting on disk.&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;behind&lt;/code&gt; is renamed &lt;code&gt;not local&lt;/code&gt;, because it never drains.&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;recent&lt;/code&gt; says &lt;code&gt;nothing in 30min&lt;/code&gt; rather than printing a bare heading.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Faster&lt;/h2&gt;
-&lt;p&gt;About 1.7s per pass, down from 8.9s. One &lt;code&gt;journalctl&lt;/code&gt; read per window instead of two, and a 4h error window rather than 24h — still wider than the slowest retry that matters, since backup scans are hourly.&lt;/p&gt;
-&lt;h2&gt;Known&lt;/h2&gt;
-&lt;p&gt;A directory whose name contains a control character cannot be backed up, and deleting it leaves jottad retrying a remote delete for ever with no client-side escape. Filed upstream as &lt;a href="https://github.com/jotta/jotta-cli-issues/issues/228" data-hovercard-type="issue" data-hovercard-url="/jotta/jotta-cli-issues/issues/228/hovercard"&gt;jotta-cli-issues#228&lt;/a&gt;. &lt;code&gt;CLAUDE.md&lt;/code&gt; lists the five remedies that were tried and ruled out.&lt;/p&gt;</content>
   </entry>
 </feed>
