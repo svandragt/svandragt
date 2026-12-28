@@ -6,3 +6,13 @@ updates:
       interval: "weekly"
     labels:
       - "dependencies"
+    groups:
+      routine:
+        update-types:
+          - minor
+          - patch
+      security:
+        applies-to: security-updates
+        update-types:
+          - minor
+          - patch
