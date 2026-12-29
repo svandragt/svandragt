@@ -21,11 +21,11 @@ Senior Web Engineer [@humanmade](https://github.com/humanmade). I build tools fo
 
 ### 📡 Latest from my blog
 <!-- BLOG-POST-LIST:START -->
+- 2026-12-28 — [Nice find: https://github.com/noirbizarre/gh-settings/ handy to maintain a central GitHub configuration file with default repo settings and apply them…](https://vandragt.com/status/963)
 - 2026-12-27 — [Just deployed my first production #Cip application! Pagefeedback is a compiled binary, SQLite persistence, a Svelte dashboard, cross-origin voting and…](https://vandragt.com/status/962)
 - 2026-12-26 — [Think I fixed the olde #iOS fat-fingering keyboard issue by disabling character preview and predictive text. This makes the keyboard area visually mor…](https://vandragt.com/status/960)
 - 2026-12-26 — [A simple #ciplang counter app for something I’m working on. type Counter public count : Integer = 0 function increment ( ) returns Counter return self…](https://vandragt.com/status/959)
 - 2026-12-23 — [Hello, world! action main ( ) print ( ' Hello, world! ' ) #projects #ciplang](https://vandragt.com/status/958)
-- 2026-12-21 — [Dailyfeed my digital morning paper, now handles posts without titles much nicer. #projects #dailyfeed](https://vandragt.com/status/957)
 <!-- BLOG-POST-LIST:END -->
 
 ---

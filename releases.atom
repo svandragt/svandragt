@@ -6,8 +6,67 @@
   <link rel="self" href="https://svandragt.github.io/svandragt/releases.atom"/>
   <link rel="alternate" href="https://github.com/svandragt"/>
   <id>https://svandragt.github.io/svandragt/releases.atom</id>
-  <updated>2026-12-27T22:57:47Z</updated>
+  <updated>2026-12-28T09:07:32Z</updated>
   <author><name>svandragt</name></author>
+  <entry>
+    <title>pagefeedback Pagefeedback v0.1.1</title>
+    <link rel="alternate" href="https://github.com/svandragt/pagefeedback/releases/tag/v0.1.1"/>
+    <id>https://github.com/svandragt/pagefeedback/releases/tag/v0.1.1</id>
+    <published>2026-12-28T09:07:32Z</published>
+    <updated>2026-12-28T09:07:32Z</updated>
+    <summary>Find out which pages visitors find helpful and why. A self-hosted feedback widget and dashboard built with Cip, Svelte and SQLite. Works on static sites.</summary>
+    <content type="html">&lt;h2&gt;Highlights&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Find the Linux download and setup instructions in the README.&lt;/li&gt;
+&lt;li&gt;Read the expanded notices for Go’s maths routines, SQLite and glibc.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Upgrade from v0.1.0&lt;/h2&gt;
+&lt;p&gt;Keep your existing server and database. Download &lt;a href="https://github.com/svandragt/pagefeedback/releases/download/v0.1.1/THIRD-PARTY-NOTICES.txt"&gt;THIRD-PARTY-NOTICES.txt&lt;/a&gt; and replace the previous copy alongside the executable. The binary, dashboard and widget are unchanged.&lt;/p&gt;
+&lt;h2&gt;First installation&lt;/h2&gt;
+&lt;p&gt;Download &lt;code&gt;pagefeedback-v0.1.1-linux-amd64.tar.gz&lt;/code&gt; and &lt;code&gt;SHA256SUMS&lt;/code&gt; into an empty directory. The archive includes the server, dashboard, widget and local nginx example. The separate &lt;code&gt;pagefeedback-linux-amd64&lt;/code&gt; download contains only the server.&lt;/p&gt;
+&lt;p&gt;On Ubuntu 24.04, install the runtime and local example tools, then verify and unpack the archive.&lt;/p&gt;
+&lt;div class="highlight highlight-source-shell notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="sudo apt install libsqlite3-0 nginx openssl
+grep '  pagefeedback-v0.1.1-linux-amd64.tar.gz$' SHA256SUMS | sha256sum -c - &amp;amp;&amp;amp;
+  tar -xzf pagefeedback-v0.1.1-linux-amd64.tar.gz
+./pagefeedback --help
+mkdir -p .local/logs
+printf http://127.0.0.1:18733 &amp;gt; .local/dashboard-origin
+printf 'owner:%s\n' &amp;quot;$(openssl passwd -apr1 local-test)&amp;quot; &amp;gt; .local/passwd
+(cd .local &amp;amp;&amp;amp; ../pagefeedback)"&gt;&lt;pre&gt;sudo apt install libsqlite3-0 nginx openssl
+grep &lt;span class="pl-s"&gt;&lt;span class="pl-pds"&gt;'&lt;/span&gt;  pagefeedback-v0.1.1-linux-amd64.tar.gz$&lt;span class="pl-pds"&gt;'&lt;/span&gt;&lt;/span&gt; SHA256SUMS &lt;span class="pl-k"&gt;|&lt;/span&gt; sha256sum -c - &lt;span class="pl-k"&gt;&amp;amp;&amp;amp;&lt;/span&gt;
+  tar -xzf pagefeedback-v0.1.1-linux-amd64.tar.gz
+./pagefeedback --help
+mkdir -p .local/logs
+&lt;span class="pl-c1"&gt;printf&lt;/span&gt; http://127.0.0.1:18733 &lt;span class="pl-k"&gt;&amp;gt;&lt;/span&gt; .local/dashboard-origin
+&lt;span class="pl-c1"&gt;printf&lt;/span&gt; &lt;span class="pl-s"&gt;&lt;span class="pl-pds"&gt;'&lt;/span&gt;owner:%s\n&lt;span class="pl-pds"&gt;'&lt;/span&gt;&lt;/span&gt; &lt;span class="pl-s"&gt;&lt;span class="pl-pds"&gt;"&lt;/span&gt;&lt;span class="pl-s"&gt;&lt;span class="pl-pds"&gt;$(&lt;/span&gt;openssl passwd -apr1 local-test&lt;span class="pl-pds"&gt;)&lt;/span&gt;&lt;/span&gt;&lt;span class="pl-pds"&gt;"&lt;/span&gt;&lt;/span&gt; &lt;span class="pl-k"&gt;&amp;gt;&lt;/span&gt; .local/passwd
+(cd .local &lt;span class="pl-k"&gt;&amp;amp;&amp;amp;&lt;/span&gt; ../pagefeedback)&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;Continue with &lt;a href="https://github.com/svandragt/pagefeedback/blob/v0.1.1/README.md#3-start-the-local-proxy"&gt;step 3 of the local example&lt;/a&gt;. Use the test credentials only on your own machine. Before going live, follow the &lt;a href="https://github.com/svandragt/pagefeedback/blob/v0.1.1/README.md#hosting-requirements"&gt;hosting requirements&lt;/a&gt;.&lt;/p&gt;
+&lt;h2&gt;How we checked&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Check&lt;/th&gt;
+&lt;th&gt;Result&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Binary&lt;/td&gt;
+&lt;td&gt;The executable matches v0.1.0 byte for byte.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Installation&lt;/td&gt;
+&lt;td&gt;The extracted server registered a site and saved a vote through the bundled nginx example on isolated local ports.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Integrity&lt;/td&gt;
+&lt;td&gt;The archive, binary and notices passed SHA-256 verification.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2&gt;Known gaps&lt;/h2&gt;
+&lt;p&gt;The binary targets Linux x86-64 with glibc 2.34 or later and SQLite 3.37 or later. Building from source requires access to the private Cip repository.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>pagefeedback Pagefeedback v0.1.0</title>
     <link rel="alternate" href="https://github.com/svandragt/pagefeedback/releases/tag/v0.1.0"/>
@@ -3441,27 +3500,5 @@ and in reply links.&lt;/li&gt;
 &lt;li&gt;A &lt;code&gt;.env&lt;/code&gt; value containing an apostrophe is quoted so it can't break the file.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Plus a sweep of fifteen further silent-failure fixes across the codebase.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>gala-xy v0.2.0</title>
-    <link rel="alternate" href="https://github.com/svandragt/gala-xy/releases/tag/v0.2.0"/>
-    <id>https://github.com/svandragt/gala-xy/releases/tag/v0.2.0</id>
-    <published>2026-08-21T09:11:31Z</published>
-    <updated>2026-08-21T09:34:29Z</updated>
-    <summary>Gala window manager plugin adding a focus border and Alt-Tab-style switching</summary>
-    <content type="html">&lt;h2&gt;Window switching&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Super+Left and Super+Right switch focus between the open windows on the current workspace, in most-recently-used order and wrapping at the ends — like Alt+Tab, on discrete key presses. Excluded windows (panels, docks) are skipped.&lt;/li&gt;
-&lt;li&gt;The order stays fixed while you step through it and only refreshes when focus changes by other means (a click, a new window), so both directions walk through every window without ping-ponging.&lt;/li&gt;
-&lt;li&gt;The shortcuts are rebindable in &lt;strong&gt;System Settings → Window Behaviour → Shortcuts&lt;/strong&gt; or via &lt;code&gt;gsettings&lt;/code&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Focus ring&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;The focus ring now stays layered below always-on-top windows instead of drawing over them.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Settings&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;The Switchboard plug is renamed &lt;strong&gt;Window Behaviour&lt;/strong&gt; and gains a Shortcuts page alongside the existing Exclusions page.&lt;/li&gt;
-&lt;/ul&gt;</content>
   </entry>
 </feed>
