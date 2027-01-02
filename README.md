@@ -21,11 +21,11 @@ Senior Web Engineer [@humanmade](https://github.com/humanmade). I build tools fo
 
 ### 📡 Latest from my blog
 <!-- BLOG-POST-LIST:START -->
+- 2027-01-01 — [My #RuleSnapper project noted an interesting change in Vinted Catalogue Rules: it was previously not prohibited to put screenshots of items up for sal…](https://vandragt.com/status/965)
 - 2026-12-26 — [A simple #ciplang counter app for something I’m working on. type Counter public count: Integer = 0 function increment() returns Counter return self wi…](https://vandragt.com/status/959)
 - 2026-12-23 — [Hello, world! action main() print( 'Hello, world!' ) #projects #ciplang](https://vandragt.com/status/958)
 - 2026-12-29 — [Can a programming language adapt to the way the programmer thinks?](https://vandragt.com/can-a-programming-language-adapt-to-the-way-the-programmer-thinks-)
 - 2026-12-28 — [Nice find: https://github.com/noirbizarre/gh-settings/ handy to maintain a central GitHub configuration file with default repo settings and apply them…](https://vandragt.com/status/963)
-- 2026-12-27 — [Just deployed my first production #Cip application! Pagefeedback is a compiled binary, SQLite persistence, a Svelte dashboard, cross-origin voting and…](https://vandragt.com/status/962)
 <!-- BLOG-POST-LIST:END -->
 
 ---

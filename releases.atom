@@ -6,14 +6,14 @@
   <link rel="self" href="https://svandragt.github.io/svandragt/releases.atom"/>
   <link rel="alternate" href="https://github.com/svandragt"/>
   <id>https://svandragt.github.io/svandragt/releases.atom</id>
-  <updated>2026-12-28T09:07:32Z</updated>
+  <updated>2027-01-01T14:20:49Z</updated>
   <author><name>svandragt</name></author>
   <entry>
-    <title>pagefeedback Pagefeedback v0.1.1</title>
+    <title>pagefeedback v0.1.1</title>
     <link rel="alternate" href="https://github.com/svandragt/pagefeedback/releases/tag/v0.1.1"/>
     <id>https://github.com/svandragt/pagefeedback/releases/tag/v0.1.1</id>
     <published>2026-12-28T09:07:32Z</published>
-    <updated>2026-12-28T09:07:32Z</updated>
+    <updated>2027-01-01T14:20:49Z</updated>
     <summary>Find out which pages visitors find helpful and why. A self-hosted feedback widget and dashboard built with Cip, Svelte and SQLite. Works on static sites.</summary>
     <content type="html">&lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
@@ -68,11 +68,11 @@ mkdir -p .local/logs
 &lt;p&gt;The binary targets Linux x86-64 with glibc 2.34 or later and SQLite 3.37 or later. Building from source requires access to the private Cip repository.&lt;/p&gt;</content>
   </entry>
   <entry>
-    <title>pagefeedback Pagefeedback v0.1.0</title>
+    <title>pagefeedback v0.1.0</title>
     <link rel="alternate" href="https://github.com/svandragt/pagefeedback/releases/tag/v0.1.0"/>
     <id>https://github.com/svandragt/pagefeedback/releases/tag/v0.1.0</id>
     <published>2026-12-27T22:57:47Z</published>
-    <updated>2026-12-27T22:57:47Z</updated>
+    <updated>2027-01-01T14:20:38Z</updated>
     <summary>Find out which pages visitors find helpful and why. A self-hosted feedback widget and dashboard built with Cip, Svelte and SQLite. Works on static sites.</summary>
     <content type="html">&lt;h2&gt;Highlights&lt;/h2&gt;
 &lt;ul&gt;
